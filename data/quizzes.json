@@ -1,0 +1,157 @@
+{
+  "quizzes": [
+    {
+      "id": "quiz-html-basics",
+      "title": "HTML Basics Quiz",
+      "courseId": "html",
+      "questions": [
+        {
+          "q": "Which tag is used for the largest heading?",
+          "options": [
+            "<h6>",
+            "<heading>",
+            "<h1>",
+            "<p>"
+          ],
+          "answer": 2,
+          "why": "<h1> is the highest-level heading tag."
+        },
+        {
+          "q": "Where should the <title> tag go?",
+          "options": [
+            "Inside <body>",
+            "Inside <head>",
+            "After </html>",
+            "Inside <footer>"
+          ],
+          "answer": 1,
+          "why": "The title is metadata and belongs in the head."
+        },
+        {
+          "q": "Which attribute improves image accessibility?",
+          "options": [
+            "src",
+            "alt",
+            "href",
+            "style"
+          ],
+          "answer": 1,
+          "why": "alt provides a text alternative for images."
+        }
+      ]
+    },
+    {
+      "id": "quiz-css-basics",
+      "title": "CSS Fundamentals Quiz",
+      "courseId": "css",
+      "questions": [
+        {
+          "q": "Which property controls space inside the border?",
+          "options": [
+            "margin",
+            "padding",
+            "gap",
+            "outline"
+          ],
+          "answer": 1,
+          "why": "Padding is inside the border."
+        },
+        {
+          "q": "Which layout is best for 2\u2011D (rows + columns)?",
+          "options": [
+            "Flexbox",
+            "Float",
+            "Grid",
+            "Position"
+          ],
+          "answer": 2,
+          "why": "CSS Grid is designed for two-dimensional layouts."
+        },
+        {
+          "q": "Which selector targets a class?",
+          "options": [
+            "#box",
+            ".box",
+            "box",
+            "@box"
+          ],
+          "answer": 1,
+          "why": "Classes use a dot prefix."
+        }
+      ]
+    },
+    {
+      "id": "quiz-js-basics",
+      "title": "JavaScript Fundamentals Quiz",
+      "courseId": "js",
+      "questions": [
+        {
+          "q": "Which keyword should you prefer for variables that won't be reassigned?",
+          "options": [
+            "var",
+            "let",
+            "const",
+            "static"
+          ],
+          "answer": 2,
+          "why": "const prevents reassignment."
+        },
+        {
+          "q": "What does querySelector return?",
+          "options": [
+            "All matching elements",
+            "The first matching element",
+            "Only ids",
+            "Only classes"
+          ],
+          "answer": 1,
+          "why": "querySelector returns the first match."
+        },
+        {
+          "q": "fetch() returns\u2026",
+          "options": [
+            "A number",
+            "A Promise",
+            "An array",
+            "A boolean"
+          ],
+          "answer": 1,
+          "why": "fetch() is asynchronous and returns a Promise."
+        },
+        {
+          "q": "Which loop is best for iterating array values?",
+          "options": [
+            "for...in",
+            "for...of",
+            "switch",
+            "try/catch"
+          ],
+          "answer": 1,
+          "why": "for...of iterates values of iterables like arrays."
+        },
+        {
+          "q": "What does JSON.stringify do?",
+          "options": [
+            "Converts JSON to object",
+            "Converts object to JSON text",
+            "Sorts an array",
+            "Fetches data"
+          ],
+          "answer": 1,
+          "why": "JSON.stringify turns a JS object into JSON text."
+        },
+        {
+          "q": "Which is safer for user input display?",
+          "options": [
+            "innerHTML",
+            "textContent",
+            "document.write",
+            "eval"
+          ],
+          "answer": 1,
+          "why": "textContent renders as plain text and prevents HTML injection."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,2651 @@
+{
+  "site": {
+    "name": "LearnWeb",
+    "tagline": "HTML, CSS & JavaScript tutorials with examples, editor, quizzes and projects."
+  },
+  "courses": [
+    {
+      "id": "html",
+      "name": "HTML Tutorial",
+      "short": "Learn HTML from basics to advanced concepts.",
+      "icon": "<>",
+      "level": "Beginner \u2192 Advanced"
+    },
+    {
+      "id": "css",
+      "name": "CSS Tutorial",
+      "short": "Design beautiful pages with CSS.",
+      "icon": "{}",
+      "level": "Beginner \u2192 Advanced"
+    },
+    {
+      "id": "js",
+      "name": "JavaScript Tutorial",
+      "short": "Programming for the web with JavaScript.",
+      "icon": "JS",
+      "level": "Beginner \u2192 Advanced"
+    }
+  ],
+  "lessonGroups": [
+    {
+      "courseId": "html",
+      "title": "HTML Basics",
+      "lessons": [
+        "html-intro",
+        "html-structure",
+        "html-elements",
+        "html-attributes",
+        "html-headings",
+        "html-paragraphs",
+        "html-links",
+        "html-images",
+        "html-lists",
+        "html-tables",
+        "html-forms",
+        "html-semantic",
+        "html-comments",
+        "html-block-inline",
+        "html-classes-ids",
+        "html-meta-viewport",
+        "html-iframes",
+        "html-input-types"
+      ]
+    },
+    {
+      "courseId": "html",
+      "title": "HTML Advanced",
+      "lessons": [
+        "html-meta-viewport",
+        "html-meta-seo",
+        "html-iframes"
+      ]
+    },
+    {
+      "courseId": "css",
+      "title": "CSS Fundamentals",
+      "lessons": [
+        "css-intro",
+        "css-selectors",
+        "css-box-model",
+        "css-units",
+        "css-colors",
+        "css-typography",
+        "css-layout-display",
+        "css-position",
+        "css-flexbox",
+        "css-grid",
+        "css-responsive",
+        "css-animations",
+        "css-variables",
+        "css-specificity"
+      ]
+    },
+    {
+      "courseId": "css",
+      "title": "CSS Advanced",
+      "lessons": [
+        "css-variables",
+        "css-transitions",
+        "css-animations"
+      ]
+    },
+    {
+      "courseId": "js",
+      "title": "JavaScript Fundamentals",
+      "lessons": [
+        "js-intro",
+        "js-variables",
+        "js-datatypes-overview",
+        "js-operators",
+        "js-conditionals",
+        "js-loops",
+        "js-functions",
+        "js-arrays",
+        "js-objects",
+        "js-dom-intro",
+        "js-events",
+        "js-fetch",
+        "js-async-await",
+        "js-loop-for",
+        "js-loop-while",
+        "js-loop-do-while",
+        "js-loop-for-of",
+        "js-loop-for-in",
+        "js-loop-foreach",
+        "js-break-continue"
+      ]
+    },
+    {
+      "courseId": "js",
+      "title": "JavaScript Advanced",
+      "lessons": [
+        "js-async-await",
+        "js-promises",
+        "js-modules",
+        "js-storage",
+        "js-error-handling",
+        "js-performance"
+      ]
+    },
+    {
+      "courseId": "js",
+      "title": "JavaScript Getting Started",
+      "lessons": [
+        "js-what-is-js",
+        "js-add-js-to-page",
+        "js-console"
+      ]
+    },
+    {
+      "courseId": "js",
+      "title": "JavaScript Basics",
+      "lessons": [
+        "js-variables",
+        "js-scope",
+        "js-hoisting",
+        "js-datatypes-overview",
+        "js-type-conversion",
+        "js-operators",
+        "js-equality",
+        "js-strings",
+        "js-numbers",
+        "js-template-literals"
+      ]
+    },
+    {
+      "courseId": "js",
+      "title": "Control Flow",
+      "lessons": [
+        "js-conditionals",
+        "js-ternary",
+        "js-switch",
+        "js-loops",
+        "js-loop-for",
+        "js-loop-while",
+        "js-loop-do-while",
+        "js-loop-for-of",
+        "js-loop-for-in",
+        "js-loop-foreach",
+        "js-break-continue"
+      ]
+    },
+    {
+      "courseId": "js",
+      "title": "Functions",
+      "lessons": [
+        "js-functions",
+        "js-function-params",
+        "js-callbacks",
+        "js-arrow-vs-function",
+        "js-closures"
+      ]
+    },
+    {
+      "courseId": "js",
+      "title": "Arrays and Objects",
+      "lessons": [
+        "js-arrays",
+        "js-array-methods",
+        "js-reduce",
+        "js-sort",
+        "js-array-spread",
+        "js-objects",
+        "js-object-keys",
+        "js-object-destructuring",
+        "js-object-spread",
+        "js-json",
+        "js-destructuring"
+      ]
+    },
+    {
+      "courseId": "js",
+      "title": "DOM and Events",
+      "lessons": [
+        "js-dom-what-is-dom",
+        "js-dom-nodes",
+        "js-dom-select",
+        "js-dom-text",
+        "js-dom-attributes",
+        "js-dom-create-elements",
+        "js-dom-traversal",
+        "js-dom-performance",
+        "js-dom-intro",
+        "js-dom-selectors",
+        "js-dom-create",
+        "js-dom-classlist",
+        "js-dom-styles",
+        "js-events",
+        "js-event-delegation",
+        "js-event-flow",
+        "js-form-validation",
+        "js-dom-ready",
+        "js-dom-manipulation-patterns",
+        "js-security-dom"
+      ]
+    },
+    {
+      "courseId": "js",
+      "title": "Async JavaScript",
+      "lessons": [
+        "js-promises",
+        "js-async-await",
+        "js-promise-all",
+        "js-try-catch-async",
+        "js-fetch",
+        "js-fetch-post",
+        "js-render-list",
+        "js-event-loop"
+      ]
+    },
+    {
+      "courseId": "js",
+      "title": "Browser APIs and Best Practices",
+      "lessons": [
+        "js-storage",
+        "js-location",
+        "js-performance",
+        "js-security-xss",
+        "js-classes",
+        "js-this",
+        "js-prototypes",
+        "js-date",
+        "js-theme-toggle",
+        "js-modules",
+        "js-optional-chaining",
+        "js-nullish-coalescing"
+      ]
+    },
+    {
+      "courseId": "html",
+      "title": "HTML Getting Started",
+      "lessons": [
+        "html-intro",
+        "html-document-structure",
+        "html-elements-tags",
+        "html-attributes",
+        "html-comments"
+      ]
+    },
+    {
+      "courseId": "html",
+      "title": "HTML Text and Content",
+      "lessons": [
+        "html-headings",
+        "html-paragraphs",
+        "html-links",
+        "html-images",
+        "html-lists",
+        "html-tables"
+      ]
+    },
+    {
+      "courseId": "html",
+      "title": "HTML Forms",
+      "lessons": [
+        "html-forms",
+        "html-input-types",
+        "html-form-validation"
+      ]
+    },
+    {
+      "courseId": "html",
+      "title": "HTML Layout and Semantics",
+      "lessons": [
+        "html-block-inline",
+        "html-classes-ids",
+        "html-semantic",
+        "html-accessibility"
+      ]
+    },
+    {
+      "courseId": "css",
+      "title": "CSS Getting Started",
+      "lessons": [
+        "css-intro",
+        "css-selectors",
+        "css-specificity"
+      ]
+    },
+    {
+      "courseId": "css",
+      "title": "CSS Core Concepts",
+      "lessons": [
+        "css-box-model",
+        "css-units",
+        "css-colors",
+        "css-typography",
+        "css-display",
+        "css-position"
+      ]
+    },
+    {
+      "courseId": "css",
+      "title": "CSS Layout",
+      "lessons": [
+        "css-flexbox",
+        "css-grid",
+        "css-responsive"
+      ]
+    },
+    {
+      "courseId": "html",
+      "title": "HTML Head and Metadata",
+      "lessons": [
+        "html-head",
+        "html-favicon",
+        "html-meta-viewport",
+        "html-meta-seo",
+        "html-seo-structure"
+      ]
+    },
+    {
+      "courseId": "html",
+      "title": "HTML Media",
+      "lessons": [
+        "html-images",
+        "html-responsive-images",
+        "html-audio-video",
+        "html-svg",
+        "html-canvas"
+      ]
+    },
+    {
+      "courseId": "html",
+      "title": "HTML Text",
+      "lessons": [
+        "html-headings",
+        "html-paragraphs",
+        "html-text-formatting",
+        "html-links",
+        "html-lists",
+        "html-tables"
+      ]
+    },
+    {
+      "courseId": "html",
+      "title": "HTML Forms Deep",
+      "lessons": [
+        "html-forms",
+        "html-form-elements",
+        "html-input-types",
+        "html-input-advanced",
+        "html-form-validation",
+        "html-form-accessibility",
+        "html-accessibility",
+        "html-aria"
+      ]
+    },
+    {
+      "courseId": "html",
+      "title": "HTML Layout",
+      "lessons": [
+        "html-semantic",
+        "html-semantic-layout",
+        "html-block-inline",
+        "html-classes-ids"
+      ]
+    },
+    {
+      "courseId": "css",
+      "title": "CSS Foundations",
+      "lessons": [
+        "css-intro",
+        "css-selectors",
+        "css-cascade",
+        "css-specificity",
+        "css-inheritance"
+      ]
+    },
+    {
+      "courseId": "css",
+      "title": "CSS Design",
+      "lessons": [
+        "css-colors",
+        "css-typography",
+        "css-borders-shadows",
+        "css-spacing-system",
+        "css-variables"
+      ]
+    },
+    {
+      "courseId": "css",
+      "title": "CSS Layout Deep",
+      "lessons": [
+        "css-box-model",
+        "css-units",
+        "css-display",
+        "css-position",
+        "css-flexbox",
+        "css-flexbox-patterns",
+        "css-grid",
+        "css-grid-patterns"
+      ]
+    },
+    {
+      "courseId": "css",
+      "title": "Responsive and Accessibility",
+      "lessons": [
+        "css-responsive",
+        "css-responsive-patterns",
+        "css-accessibility",
+        "css-reduced-motion"
+      ]
+    },
+    {
+      "courseId": "css",
+      "title": "Motion",
+      "lessons": [
+        "css-transitions",
+        "css-animations"
+      ]
+    },
+    {
+      "courseId": "js",
+      "title": "JavaScript Basics (Beginner Friendly)",
+      "lessons": [
+        "js-intro",
+        "js-variables",
+        "js-datatypes-overview",
+        "js-datatype-string",
+        "js-datatype-number",
+        "js-datatype-boolean",
+        "js-datatype-null-undefined",
+        "js-datatype-object",
+        "js-datatype-array",
+        "js-datatype-typeof",
+        "js-datatype-conversion",
+        "js-operators",
+        "js-conditionals",
+        "js-loops-for",
+        "js-loops-while",
+        "js-loops-do-while",
+        "js-loops-for-of",
+        "js-loops-for-in",
+        "js-loops-break-continue"
+      ]
+    }
+  ],
+  "lessons": [
+    {
+      "id": "html-intro",
+      "courseId": "html",
+      "title": "Introduction to HTML",
+      "concept": "HTML (HyperText Markup Language) is the standard language used to structure content on the web.",
+      "syntax": "<!doctype html>\n<html>\n  <head>...</head>\n  <body>...</body>\n</html>",
+      "explanation": "HTML describes the structure of a page using elements (tags). Browsers read HTML and build the DOM (Document Object Model), which is the \u201ctree\u201d representation of your page.\n\nHTML is not a programming language\u2014there are no loops or conditions in HTML. Instead, HTML defines:\n- What content exists (text, images, links, forms)\n- What role each piece has (heading, paragraph, navigation, article)\n- How content is grouped and labeled for CSS and JavaScript\n\nA good HTML page is:\n- Semantic (uses meaningful tags like <header>, <nav>, <main>, <article>)\n- Accessible (works with screen readers and keyboard)\n- Easy to style (clean structure with classes/ids)\n- Easy to script (stable IDs and data-* attributes)",
+      "diagram": "",
+      "example": "<!doctype html>\n<html>\n<head>\n  <meta charset=\"utf-8\">\n  <meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">\n  <title>My First Page</title>\n</head>\n<body>\n  <h1>Hello HTML</h1>\n  <p>This is a simple web page.</p>\n</body>\n</html>",
+      "output": "Shows a page with a heading and a paragraph.",
+      "tips": [
+        "HTML = structure, CSS = design, JavaScript = behavior.",
+        "Always include meta charset and viewport."
+      ]
+    },
+    {
+      "id": "html-structure",
+      "courseId": "html",
+      "title": "HTML Document Structure",
+      "concept": "An HTML document has a head (metadata) and body (visible page content).",
+      "syntax": "<head>\n  <meta charset=\"utf-8\">\n  <title>Title</title>\n</head>\n<body>...</body>",
+      "explanation": "The <head> holds information for the browser and search engines (title, meta tags, CSS links). The <body> holds everything users see.",
+      "diagram": "",
+      "example": "<!doctype html>\n<html>\n<head>\n  <meta charset=\"utf-8\">\n  <meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">\n  <title>Structure</title>\n</head>\n<body>\n  <header>Header</header>\n  <main>Main</main>\n  <footer>Footer</footer>\n</body>\n</html>",
+      "output": "A simple page showing Header, Main, Footer text.",
+      "tips": [
+        "Keep head clean: title + essential meta + CSS links.",
+        "Use <main> for the primary content area."
+      ]
+    },
+    {
+      "id": "html-elements",
+      "courseId": "html",
+      "title": "HTML Elements & Tags",
+      "concept": "Elements are building blocks. Most have an opening tag, content, and a closing tag.",
+      "syntax": "<tagname>content</tagname>",
+      "explanation": "Some elements are void (self-closing) like <img>, <br>, <hr>. Elements can be nested to build a page structure.",
+      "diagram": "",
+      "example": "<h2>About</h2>\n<p>We <strong>love</strong> web development.</p>\n<hr>\n<p>Line break<br>here.</p>",
+      "output": "Headings, paragraphs, a horizontal line, and a line break.",
+      "tips": [
+        "Proper nesting matters.",
+        "Prefer semantic elements over too many <div>."
+      ]
+    },
+    {
+      "id": "html-attributes",
+      "courseId": "html",
+      "title": "HTML Attributes",
+      "concept": "Attributes provide extra information about an element (id, class, src, href, title, aria-*).",
+      "syntax": "<tag attribute=\"value\">...</tag>\n\n<a href=\"/about\" title=\"Go to about\">About</a>",
+      "explanation": "Attributes appear in the opening tag. Common attributes:\n- id: unique identifier\n- class: reusable label for CSS/JS\n- href/src: link/image target\n- alt: image text alternative\n- title: tooltip text\n\nBoolean attributes are true when present (e.g., required, disabled, checked).",
+      "diagram": "",
+      "example": "<a href=\"https://example.com\" target=\"_blank\" rel=\"noopener\">Open Example</a>",
+      "output": "Creates a link that opens in a new tab.",
+      "tips": [
+        "Use rel=\"noopener\" when target=_blank for security.",
+        "Always add alt text to images."
+      ]
+    },
+    {
+      "id": "html-links",
+      "courseId": "html",
+      "title": "Links (Anchor tag)",
+      "concept": "Links connect pages and resources using the <a> element.",
+      "syntax": "<a href=\"url\">Link text</a>\n<a href=\"#section\">Jump</a>\n<a href=\"mailto:name@example.com\">Email</a>",
+      "explanation": "The href attribute defines the destination. Links can point to:\n- Other pages\n- A section within the page (#id)\n- Files (PDFs, images)\n- Email (mailto:) or phone (tel:)\n\nFor accessibility, link text should describe the destination (avoid \u201cclick here\u201d).",
+      "diagram": "",
+      "example": "<a href=\"https://example.com\">Visit Example</a>\n<br>\n<a href=\"#info\">Jump to Info</a>\n\n<h2 id=\"info\">Info</h2>\n<p>Jumped here.</p>",
+      "output": "First link opens another site; second jumps down to the Info section.",
+      "tips": [
+        "Use meaningful link text.",
+        "Use rel=\"noopener\" with target=_blank."
+      ]
+    },
+    {
+      "id": "html-images",
+      "courseId": "html",
+      "title": "Images",
+      "concept": "Images are embedded using <img>. The alt attribute provides text alternatives for accessibility.",
+      "syntax": "<img src=\"path\" alt=\"description\">",
+      "explanation": "alt is required for accessibility and SEO:\n- If the image is important, describe it\n- If decorative, use alt=\"\" (empty alt)\n\nYou can control size with width/height attributes or CSS.",
+      "diagram": "",
+      "example": "<img src=\"https://via.placeholder.com/320x120\" alt=\"Placeholder banner\" width=\"320\" height=\"120\">",
+      "output": "Shows a placeholder image (banner).",
+      "tips": [
+        "Always include alt text.",
+        "Prefer CSS for responsive sizing (max-width:100%)."
+      ]
+    },
+    {
+      "id": "html-lists",
+      "courseId": "html",
+      "title": "Lists (ul / ol / li)",
+      "concept": "Lists group related items. Use unordered lists for bullets and ordered lists for steps.",
+      "syntax": "<ul>\n  <li>Item</li>\n</ul>\n\n<ol>\n  <li>Step</li>\n</ol>",
+      "explanation": "Use:\n- <ul> for unordered lists (bullets)\n- <ol> for ordered lists (numbers)\n- <li> for list items\n\nLists are commonly used for navigation menus, features, instructions, and more.",
+      "diagram": "",
+      "example": "<h3>Shopping list</h3>\n<ul>\n  <li>Milk</li>\n  <li>Bread</li>\n</ul>\n\n<h3>Steps</h3>\n<ol>\n  <li>Open editor</li>\n  <li>Write HTML</li>\n  <li>Run</li>\n</ol>",
+      "output": "Shows a bullet list and a numbered steps list.",
+      "tips": []
+    },
+    {
+      "id": "html-tables",
+      "courseId": "html",
+      "title": "Tables",
+      "concept": "Tables display tabular data (rows and columns).",
+      "syntax": "<table>\n  <thead>...</thead>\n  <tbody>...</tbody>\n</table>",
+      "explanation": "Tables should be used for data (not page layout). Structure:\n- <table> container\n- <tr> row\n- <th> header cell\n- <td> data cell\n- <thead> header section\n- <tbody> body section\n\nFor accessibility, use <th> for headers and consider scope=\"col\"/\"row\".",
+      "diagram": "",
+      "example": "<table border=\"1\" cellpadding=\"6\">\n  <thead>\n    <tr><th scope=\"col\">Name</th><th scope=\"col\">Score</th></tr>\n  </thead>\n  <tbody>\n    <tr><td>Asha</td><td>92</td></tr>\n    <tr><td>Ravi</td><td>85</td></tr>\n  </tbody>\n</table>",
+      "output": "Shows a simple 2-column table with two rows.",
+      "tips": [
+        "Use CSS for styling instead of border attributes in real projects."
+      ]
+    },
+    {
+      "id": "html-forms",
+      "courseId": "html",
+      "title": "Forms Overview",
+      "concept": "Forms collect user input and send it to a server or handle it with JavaScript.",
+      "syntax": "<form action=\"/submit\" method=\"post\">\n  <input name=\"email\">\n  <button type=\"submit\">Submit</button>\n</form>",
+      "explanation": "Forms Overview (from scratch)\n\n## In simple words\nA **form** is how a website takes input from a user (login, signup, search, feedback).\n\n## Main parts of a form\n1) <form> wrapper\n2) Form controls: input, textarea, select, button\n3) Labels (<label>) so users know what to type\n4) Validation (required, pattern, min/max, etc.)\n\n## GET vs POST (very important)\n- **GET**: sends data in URL (good for search). Example: /search?q=html\n- **POST**: sends data in body (good for login, signup).\n\n## Typical real website flow\n1) User fills form\n2) Browser checks basic validation\n3) JavaScript can do extra checks\n4) Data is sent to server (or handled in JS)\n\n## Example\nA contact form with required fields.",
+      "diagram": "",
+      "example": "<form>\n  <label>Email: <input type=\"email\" required></label>\n  <button type=\"submit\">Send</button>\n</form>",
+      "output": "Shows an email input and a submit button. Browser validates email when submitting.",
+      "tips": [
+        "Always label inputs with <label> for accessibility.",
+        "Use required/pattern/min/max for basic validation."
+      ]
+    },
+    {
+      "id": "html-semantic",
+      "courseId": "html",
+      "title": "Semantic HTML",
+      "concept": "Semantic elements describe meaning and structure (header, nav, main, section, article, footer).",
+      "syntax": "<header>...</header>\n<nav>...</nav>\n<main>...</main>\n<section>...</section>\n<footer>...</footer>",
+      "explanation": "Semantic HTML improves:\n- Accessibility: screen readers understand layout\n- SEO: search engines interpret content structure\n- Maintainability: code is easier to read\n\nExamples:\n- <nav> for navigation links\n- <article> for independent content (blog post)\n- <section> for grouping related content",
+      "diagram": "",
+      "example": "<header><h1>My Blog</h1></header>\n<nav>\n  <a href=\"#\">Home</a> |\n  <a href=\"#\">Posts</a>\n</nav>\n<main>\n  <article>\n    <h2>First Post</h2>\n    <p>Hello!</p>\n  </article>\n</main>\n<footer>\u00a9 2026</footer>",
+      "output": "Shows a basic semantic page structure.",
+      "tips": [
+        "Use semantic tags instead of too many <div> elements."
+      ]
+    },
+    {
+      "id": "css-intro",
+      "courseId": "css",
+      "title": "Introduction to CSS",
+      "concept": "CSS (Cascading Style Sheets) controls the visual design of HTML: layout, colors, spacing, typography, and responsiveness.",
+      "syntax": "selector { property: value; }",
+      "explanation": "CSS works by selecting HTML elements (selectors) and applying properties (rules). \u201cCascading\u201d means if multiple rules match an element, CSS decides which one wins using the cascade + specificity + order.\n\nGood CSS is:\n- Consistent (uses a design system)\n- Reusable (classes, utility patterns)\n- Responsive (works on mobile and desktop)\n- Maintainable (clear naming, fewer overrides)",
+      "diagram": "",
+      "example": "<h2>Hello CSS</h2>\n<p class=\"note\">Styled with CSS.</p>\n<style>\n  h2{color:#1e6bd6}\n  .note{padding:10px;border:1px solid rgba(0,0,0,.12);border-radius:12px}\n</style>",
+      "output": "Heading turns blue and the paragraph becomes a bordered card.",
+      "tips": [
+        "Prefer classes for styling instead of styling tags directly in big sites."
+      ]
+    },
+    {
+      "id": "css-selectors",
+      "courseId": "css",
+      "title": "CSS Selectors (Basics \u2192 Advanced)",
+      "concept": "Selectors choose which elements a CSS rule applies to.",
+      "syntax": "Element: p {}\nClass: .box {}\nID: #main {}\nAttribute: input[type=\"email\"] {}\nPseudo-class: a:hover {}\nPseudo-element: p::first-line {}",
+      "explanation": "Selectors (from scratch)\n\n## In simple words\nA selector is the part of CSS that chooses which HTML element(s) to style.\n\n## Basic selectors (must know)\n- Element selector: p, h1, button\n- Class selector: .card, .btn\n- ID selector: #header (use rarely)\n\n## Grouped and combined selectors\n- Descendant: .menu a (a inside .menu)\n- Child: .menu > a (direct child only)\n- Multiple: h1, h2, h3 { ... }\n\n## State selectors (pseudo-classes)\n- :hover (mouse over)\n- :focus-visible (keyboard focus)\n- :active (pressed)\n\n## Attribute selectors\n- input[type='email'] (style only email inputs)\n\n## Example\nStyle buttons and links on hover and focus.",
+      "diagram": "",
+      "example": "<ul class=\"menu\">\n  <li><a href=\"#\">Home</a></li>\n  <li><a href=\"#\">About</a></li>\n</ul>\n<style>\n.menu a{padding:6px 10px;display:inline-block}\n.menu a:hover{background:rgba(30,107,214,.10);border-radius:10px}\n</style>",
+      "output": "Hovering menu links adds a light background highlight.",
+      "tips": []
+    },
+    {
+      "id": "css-box-model",
+      "courseId": "css",
+      "title": "Box Model",
+      "concept": "Every element is a rectangle: content \u2192 padding \u2192 border \u2192 margin.",
+      "syntax": "box-sizing: content-box | border-box;",
+      "explanation": "Box model parts:\n- Content: the actual content area\n- Padding: space inside the border\n- Border: outline around padding/content\n- Margin: space outside the border\n\nReal layouts become easier with:\n*{ box-sizing: border-box } so width includes padding and border.",
+      "diagram": "",
+      "example": "<div class=\"box\">Box</div>\n<style>\n*{box-sizing:border-box}\n.box{width:260px;padding:16px;border:2px solid rgba(30,107,214,.55);margin:12px;border-radius:12px}\n</style>",
+      "output": "A bordered box with padding and margin.",
+      "tips": []
+    },
+    {
+      "id": "css-flexbox",
+      "courseId": "css",
+      "title": "Flexbox (Complete)",
+      "concept": "Flexbox is a one-dimensional layout system for arranging items in a row or column.",
+      "syntax": "display:flex;\njustify-content: ...;\nalign-items: ...;\ngap: ...;\nflex: ...;",
+      "explanation": "Flexbox (from scratch)\n\n## In simple words\nFlexbox is a layout system to arrange items **in a row or a column**.\n\n## Flexbox parts\n1) Flex container: element with display:flex\n2) Flex items: direct children of container\n\n## Most important properties\n- flex-direction: row / column\n- justify-content: alignment on main axis (left/right/space)\n- align-items: alignment on cross axis (top/middle/bottom)\n- gap: spacing between items\n- flex: how items grow/shrink\n\n## Common real patterns\n1) Navbar (logo left, links right)\n2) Cards in a row that wrap on small screens\n3) Centering a box\n\n## Example\nA responsive row of cards.",
+      "diagram": "",
+      "example": "<div class=\"row\">\n  <div class=\"box\">A</div>\n  <div class=\"box\">B</div>\n  <div class=\"box\">C</div>\n</div>\n<style>\n.row{display:flex;gap:10px;justify-content:space-between}\n.box{flex:1;padding:12px;border:1px solid rgba(0,0,0,.12);border-radius:12px;text-align:center}\n</style>",
+      "output": "Three boxes align in a row with equal widths and spacing.",
+      "tips": []
+    },
+    {
+      "id": "css-grid",
+      "courseId": "css",
+      "title": "CSS Grid (Complete)",
+      "concept": "Grid is a two-dimensional layout system for rows and columns.",
+      "syntax": "display:grid;\ngrid-template-columns: ...;\ngap: ...;\nplace-items: ...;",
+      "explanation": "CSS Grid (from scratch)\n\n## In simple words\nGrid is for layouts with **rows AND columns** (2D layout).\n\n## Grid parts\n1) Grid container: display:grid\n2) Tracks: columns/rows you define\n3) Grid items: children of the container\n\n## Most used properties\n- grid-template-columns (create columns)\n- gap (space between cells)\n- repeat() and fr units (flexible columns)\n- auto-fit/minmax for responsive grids\n\n## Common real patterns\n1) Page layout (sidebar + content)\n2) Responsive cards gallery\n\n## Example\nResponsive cards using auto-fit + minmax.",
+      "diagram": "",
+      "example": "<div class=\"grid\">\n  <div class=\"cell\">1</div><div class=\"cell\">2</div><div class=\"cell\">3</div><div class=\"cell\">4</div>\n</div>\n<style>\n.grid{display:grid;grid-template-columns:repeat(2,1fr);gap:10px}\n.cell{padding:14px;border:1px solid rgba(0,0,0,.12);border-radius:12px;text-align:center}\n</style>",
+      "output": "Four cells appear in a 2-column grid.",
+      "tips": []
+    },
+    {
+      "id": "css-responsive",
+      "courseId": "css",
+      "title": "Responsive Design (Media Queries)",
+      "concept": "Responsive design adapts layout for different screen sizes.",
+      "syntax": "@media (max-width: 768px) { ... }",
+      "explanation": "Real websites must work on phones, tablets, and desktops. Media queries apply CSS rules only when conditions match (like viewport width).\n\nCommon approach:\n- Design mobile-first: default for small screens\n- Add breakpoints to enhance layout on larger screens",
+      "diagram": "",
+      "example": "<div class=\"box\">Resize the window</div>\n<style>\n.box{padding:12px;border:1px solid rgba(0,0,0,.12);border-radius:12px}\n@media (min-width: 800px){\n  .box{background:rgba(30,107,214,.10)}\n}\n</style>",
+      "output": "On wide screens the box gains a light background; on small screens it stays plain.",
+      "tips": []
+    },
+    {
+      "id": "js-intro",
+      "courseId": "js",
+      "title": "Introduction to JavaScript",
+      "concept": "JavaScript adds behavior to web pages: interactivity, data fetching, validation, animations.",
+      "syntax": "console.log('Hello');",
+      "explanation": "JavaScript runs in the browser (and also on servers via Node.js). In the browser you can read and modify the DOM, handle events, and call APIs.",
+      "diagram": "",
+      "example": "document.querySelector('h1')?.addEventListener('click', () => alert('Clicked!'));",
+      "output": "Clicking the heading shows an alert.",
+      "tips": []
+    },
+    {
+      "id": "js-variables",
+      "courseId": "js",
+      "title": "Variables (let, const, var)",
+      "concept": "Variables store values. Use const by default, let when reassignment is needed, avoid var in modern code.",
+      "syntax": "const name = 'Asha';\nlet count = 0;\n// var oldStyle = 1; (avoid)",
+      "explanation": "Variables (Beginner \u2192 Advanced)\n\n## In simple words\nA **variable** is a named box that stores a value (like a number, text, or list).\n\n## Types of variable declarations\n**1) const** (recommended by default): value binding cannot be reassigned.\n**2) let**: use when the value needs to change.\n**3) var**: old style, avoid in modern code (function-scoped).\n\n## When to use which\n- Use **const** for most variables (even arrays/objects).\n- Use **let** for counters, loops, and values that change.\n- Avoid **var** unless you are reading legacy code.\n\n## Examples\nExample 1: const value\nExample 2: let value that changes\nExample 3: const array (contents can change)\n\n## Common mistakes\n- Thinking const means \u201cunchangeable object\u201d. (You can change object properties; you just can\u2019t reassign the variable.)\n- Using var and getting unexpected scope/hoisting behavior.",
+      "example": "const site = \"LearnWeb\";\nlet visits = 1;\nvisits = visits + 1;\n\nconst topics = [\"HTML\", \"CSS\"];\ntopics.push(\"JS\"); // allowed (const array)\n\nconst pre = document.createElement('pre');\npre.textContent =\n  `site: ${site}\\n` +\n  `visits: ${visits}\\n` +\n  `topics: ${topics.join(', ')}`;\ndocument.body.appendChild(pre);",
+      "output": "Shows site name, visits=2, and topics list including JS.",
+      "tips": [
+        "Prefer const for arrays/objects too; you can still change their contents.",
+        "Name variables clearly (noun/meaning)."
+      ],
+      "diagram": ""
+    },
+    {
+      "id": "js-functions",
+      "courseId": "js",
+      "title": "Functions",
+      "concept": "Functions are reusable blocks of code that can accept inputs and return outputs.",
+      "syntax": "function name(params) { /* steps */ return value; }\nconst fn = (params) => value;",
+      "explanation": "Functions (from scratch)\n\n## In simple words\nA **function** is a reusable set of steps that you can run anytime.\n\n## Parts of a function\n- **Name** (optional for arrows): what it does\n- **Parameters**: inputs\n- **Body**: steps\n- **Return value**: output (optional)\n\n## Types of functions\n**1) Function declaration:** function add(a,b) { ... }\n**2) Function expression:** const add = function(a,b) { ... }\n**3) Arrow function:** const add = (a,b) => a+b\n\n## Why it matters (real websites)\n- You don\u2019t copy/paste logic.\n- You keep code clean: one task per function.\n- You can test functions easily.\n\n## Examples\nExample 1: sum() returns a value\nExample 2: greet() uses a default parameter",
+      "example": "function sum(a, b) {\n  return a + b;\n}\nfunction greet(name = \"Guest\") {\n  return \"Hello \" + name;\n}\n\nconst pre = document.createElement('pre');\npre.textContent =\n  `sum(2,3) = ${sum(2,3)}\\n` +\n  greet() + \"\\n\" +\n  greet(\"Asha\");\ndocument.body.appendChild(pre);",
+      "output": "Shows sum result and greetings for Guest and Asha.",
+      "tips": [
+        "Keep functions small and single-purpose.",
+        "Name functions with verbs: getData, renderUI."
+      ],
+      "diagram": ""
+    },
+    {
+      "id": "js-dom-intro",
+      "courseId": "js",
+      "title": "DOM Basics",
+      "concept": "The DOM is a tree of nodes representing your HTML. JavaScript can read and change it.",
+      "syntax": "document.querySelector(selector)\nel.textContent = '...'\nel.classList.add('x')",
+      "explanation": "Use querySelector/querySelectorAll to select elements. Then update textContent/createElement/appendChild (recommended), attributes, styles, and classes. DOM changes update the page immediately.",
+      "example": "<button id=\"btn\">Add item</button>\n<ul id=\"list\"></ul>\n<script>\nconst btn=document.getElementById('btn');\nconst list=document.getElementById('list');\nlet i=1;\nbtn.addEventListener('click',()=>{\n  const li=document.createElement('li');\n  li.textContent='Item '+(i++);\n  list.appendChild(li);\n});\n</script>",
+      "output": "Clicking adds list items.",
+      "tips": [
+        "Prefer textContent over innerHTML when you don\u2019t need HTML.",
+        "Avoid frequent DOM writes inside loops\u2014batch updates."
+      ],
+      "diagram": ""
+    },
+    {
+      "id": "js-fetch",
+      "courseId": "js",
+      "title": "Fetch API (HTTP requests)",
+      "concept": "fetch() makes network requests and returns a Promise.",
+      "syntax": "fetch(url)\n  .then(r => r.json())\n  .then(data => ...)\n  .catch(err => ...)",
+      "explanation": "fetch is async; you must use then/catch or async/await. Always check response.ok to handle HTTP errors. Most APIs return JSON.",
+      "example": "<script>\nasync function load(){\n  const r = await fetch('https://jsonplaceholder.typicode.com/todos/1');\n  if(!r.ok) throw new Error('HTTP ' + r.status);\n  const data = await r.json();\n  const pre=document.createElement('pre');\npre.textContent=JSON.stringify(JSON.stringify(data, null, 2), null, 2);\ndocument.body.appendChild(pre);\n}\nload().catch(e=> document.body.textContent = e.message);\n</script>",
+      "output": "Shows a JSON todo object from the API.",
+      "tips": [
+        "Show loading UI for real apps.",
+        "Handle network failures with try/catch."
+      ],
+      "diagram": ""
+    },
+    {
+      "id": "html-headings",
+      "courseId": "html",
+      "title": "Headings",
+      "concept": "Headings (<h1> to <h6>) define the structure and outline of your content.",
+      "syntax": "<h1>Main title</h1>\n<h2>Section</h2>\n<h3>Sub-section</h3> ...",
+      "explanation": "Headings help readers and search engines understand your page. Screen readers allow users to jump between headings, so correct heading hierarchy matters.\n\nBest practices:\n- Use one <h1> for the page\u2019s main title\n- Use <h2> for major sections\n- Use <h3> for subsections under <h2>, and so on",
+      "diagram": "",
+      "example": "<h1>Web Development</h1>\n<h2>HTML</h2>\n<p>Structure</p>\n<h2>CSS</h2>\n<p>Style</p>\n<h3>Selectors</h3>\n<p>Target elements</p>",
+      "output": "Shows a big H1 title, two H2 section headings, and an H3 subheading.",
+      "tips": []
+    },
+    {
+      "id": "html-paragraphs",
+      "courseId": "html",
+      "title": "Paragraphs",
+      "concept": "Paragraphs (<p>) create readable blocks of text.",
+      "syntax": "<p>Your text here...</p>",
+      "explanation": "Browsers automatically add spacing around paragraphs. Use paragraphs for normal text content. If you need a line break inside the same paragraph (like an address), use <br> carefully.\n\nFor emphasis and meaning:\n- <strong> indicates important text\n- <em> indicates emphasis",
+      "diagram": "",
+      "example": "<p>This is a paragraph of text.</p>\n<p><strong>Important:</strong> Use paragraphs for readable content.</p>",
+      "output": "Shows two paragraphs with spacing; second contains bold important label.",
+      "tips": [
+        "Prefer semantic tags (<strong>, <em>) over styling tags like <b>, <i>."
+      ]
+    },
+    {
+      "id": "html-media",
+      "courseId": "html",
+      "title": "Media",
+      "concept": "Media is a core topic in HTML used in real websites.",
+      "syntax": "<media>...</media>  <!-- example pattern -->",
+      "explanation": "In this topic you learn what media means, why it is used, and how it works in practice. The key idea is to use media correctly so your pages are easier to build, maintain, and debug. Read the syntax, run the example, and then edit it to test different values.",
+      "diagram": "",
+      "example": "<h2>Example</h2>\n<p>Edit this example to practice.</p>",
+      "output": "A heading and a paragraph appear on the page.",
+      "tips": [
+        "You can edit this lesson in data/content.json to add more details."
+      ]
+    },
+    {
+      "id": "html-accessibility",
+      "courseId": "html",
+      "title": "Accessibility Basics (A11y)",
+      "concept": "Accessibility means your website works for everyone: keyboard users, screen readers, and different abilities.",
+      "syntax": "Use alt text, labels, headings, and ARIA where needed.",
+      "explanation": "Accessibility Basics (from scratch)\n\n## In simple words\nAccessibility (A11y) means your website works for everyone, including keyboard users and screen reader users.\n\n## Top rules for beginners\n1) Use headings in order (h1 \u2192 h2 \u2192 h3).\n2) Always label inputs with <label>.\n3) Always add alt text for images.\n4) Ensure links and buttons are keyboard accessible (Tab + Enter).\n5) Keep enough color contrast (CSS).\n\n## ARIA (when needed)\n- Use ARIA only when native HTML cannot do the job.\n- Example: icon-only button needs aria-label.\n\n## Example\nAccessible input with label and hint.",
+      "diagram": "",
+      "example": "<form>\n  <label for=\"email\">Email</label>\n  <input id=\"email\" type=\"email\" required>\n  <button>Submit</button>\n</form>",
+      "output": "A labeled input is easier for screen readers and users.",
+      "tips": []
+    },
+    {
+      "id": "html-seo-basics",
+      "courseId": "html",
+      "title": "Seo Basics",
+      "concept": "Seo Basics is a core topic in HTML used in real websites.",
+      "syntax": "<seo>...</seo>  <!-- example pattern -->",
+      "explanation": "In this topic you learn what seo basics means, why it is used, and how it works in practice. The key idea is to use seo basics correctly so your pages are easier to build, maintain, and debug. Read the syntax, run the example, and then edit it to test different values.",
+      "diagram": "",
+      "example": "<h2>Example</h2>\n<p>Edit this example to practice.</p>",
+      "output": "A heading and a paragraph appear on the page.",
+      "tips": [
+        "You can edit this lesson in data/content.json to add more details."
+      ]
+    },
+    {
+      "id": "html-canvas",
+      "courseId": "html",
+      "title": "Canvas Basics",
+      "concept": "Canvas provides a drawing surface controlled by JavaScript for dynamic graphics.",
+      "syntax": "<canvas id=\"c\" width=\"300\" height=\"150\"></canvas>\n<script>\nconst ctx=c.getContext('2d');\nctx.fillRect(...)\n</script>",
+      "explanation": "Canvas is pixel-based (bitmap). It's used for:\n- Games\n- Charts\n- Visualizations\n\nUnlike SVG, canvas drawings are not DOM elements. You redraw on each update.",
+      "diagram": "",
+      "example": "<canvas id=\"c\" width=\"260\" height=\"120\" style=\"border:1px solid rgba(0,0,0,.12)\"></canvas>\n<script>\nconst c=document.getElementById('c');\nconst ctx=c.getContext('2d');\nctx.fillStyle='rgba(30,107,214,.35)';\nctx.fillRect(20,20,120,60);\nctx.fillStyle='#1e6bd6';\nctx.font='16px ui-sans-serif';\nctx.fillText('Canvas', 160, 60);\n</script>",
+      "output": "Draws a rectangle and the word \u201cCanvas\u201d.",
+      "tips": []
+    },
+    {
+      "id": "html-svg",
+      "courseId": "html",
+      "title": "SVG Basics",
+      "concept": "SVG is a vector image format that can be embedded directly into HTML.",
+      "syntax": "<svg width=\"120\" height=\"60\">\n  <circle cx=\"30\" cy=\"30\" r=\"20\" />\n</svg>",
+      "explanation": "SVG is resolution-independent (stays sharp when zoomed). It's great for icons and diagrams.\n\nYou can:\n- Inline SVG in HTML (can style with CSS)\n- Load SVG as an image file\n\nFor learning websites, SVG is perfect for simple visual diagrams.",
+      "diagram": "",
+      "example": "<svg width=\"220\" height=\"70\" viewBox=\"0 0 220 70\" xmlns=\"http://www.w3.org/2000/svg\">\n  <rect x=\"10\" y=\"10\" width=\"200\" height=\"50\" rx=\"12\" fill=\"rgba(30,107,214,0.10)\" stroke=\"rgba(30,107,214,0.35)\"/>\n  <text x=\"110\" y=\"42\" text-anchor=\"middle\" font-family=\"ui-sans-serif\" font-size=\"16\" fill=\"#1e6bd6\">SVG Diagram</text>\n</svg>",
+      "output": "Shows a rounded rectangle with \u201cSVG Diagram\u201d text.",
+      "tips": []
+    },
+    {
+      "id": "html-localstorage",
+      "courseId": "html",
+      "title": "LocalStorage (HTML Web Storage)",
+      "concept": "Web Storage lets you store small key/value data in the browser.",
+      "syntax": "localStorage.setItem(key, value)\nlocalStorage.getItem(key)",
+      "explanation": "localStorage stores strings that persist after refresh. It is commonly used for themes, simple settings, and small app state. Do not store sensitive data.",
+      "diagram": "",
+      "example": "<button id=\"save\">Save name</button>\n<script>\n  document.getElementById('save').onclick=()=>{\n    localStorage.setItem('name','Asha');\n    alert('Saved!');\n  };\n</script>",
+      "output": "Clicking save shows 'Saved!' and stores the value in the browser.",
+      "tips": []
+    },
+    {
+      "id": "css-units",
+      "courseId": "css",
+      "title": "Units (px, %, em, rem, vw, vh)",
+      "concept": "CSS units control sizing. Choosing the right unit improves responsiveness.",
+      "syntax": "px  %  em  rem  vw  vh",
+      "explanation": "Common units:\n- px: fixed pixels\n- %: relative to parent\n- em: relative to current element\u2019s font-size\n- rem: relative to root font-size (great for scalable typography)\n- vw/vh: viewport width/height\n\nReal websites often use rem for text sizing and %/vw for flexible layouts.",
+      "diagram": "",
+      "example": "<p class=\"t\">Responsive text</p>\n<style>\nhtml{font-size:16px}\n.t{font-size:1.2rem; max-width:60ch}\n</style>",
+      "output": "Text scales based on root font size; max-width limits line length for readability.",
+      "tips": []
+    },
+    {
+      "id": "css-colors",
+      "courseId": "css",
+      "title": "Colors and Backgrounds",
+      "concept": "CSS controls color using color, background-color, gradients (optional), and opacity.",
+      "syntax": "color: #1e6bd6;\nbackground-color: rgba(30,107,214,0.1);",
+      "explanation": "Color formats:\n- Hex (#RRGGBB)\n- rgb()/rgba()\n- hsl()/hsla()\n\nUse light backgrounds and good contrast for readability. In real design systems, define colors in CSS variables.",
+      "diagram": "",
+      "example": "<div class=\"card\">Card</div>\n<style>\n.card{padding:12px;border-radius:12px;background:rgba(30,107,214,.10);border:1px solid rgba(30,107,214,.25)}\n</style>",
+      "output": "A light blue card appears.",
+      "tips": []
+    },
+    {
+      "id": "css-typography",
+      "courseId": "css",
+      "title": "Typography",
+      "concept": "Typography is choosing fonts, sizes, spacing, and line-height to make text readable.",
+      "syntax": "font-family: ...;\nfont-size: ...;\nline-height: ...;",
+      "explanation": "Typography rules for real websites:\n- Use comfortable line-height (1.5\u20131.8)\n- Limit line length (~45\u201380 characters)\n- Use consistent heading sizes\n- Use font-weight hierarchy (not bold everywhere)\n\nFor accessibility, ensure good contrast and avoid tiny font sizes.",
+      "diagram": "",
+      "example": "<p class=\"p\">Readable paragraph with good line-height and width.</p>\n<style>\n.p{font-size:16px;line-height:1.75;max-width:60ch}\n</style>",
+      "output": "Paragraph becomes easier to read.",
+      "tips": []
+    },
+    {
+      "id": "css-layout-display",
+      "courseId": "css",
+      "title": "Layout Display",
+      "concept": "Layout Display is a core topic in CSS used in real websites.",
+      "syntax": "selector {\n  property: value;\n}",
+      "explanation": "In this topic you learn what layout display means, why it is used, and how it works in practice. The key idea is to use layout display correctly so your pages are easier to build, maintain, and debug. Read the syntax, run the example, and then edit it to test different values.",
+      "diagram": "",
+      "example": "<div class=\"box\">Box</div>\n<style>\n.box{padding:12px;border:1px solid rgba(0,0,0,.12)}\n</style>",
+      "output": "A bordered box with padding.",
+      "tips": [
+        "You can edit this lesson in data/content.json to add more details."
+      ]
+    },
+    {
+      "id": "css-position",
+      "courseId": "css",
+      "title": "Position (static/relative/absolute/fixed/sticky)",
+      "concept": "position controls how elements are placed relative to normal flow or the viewport.",
+      "syntax": "position: static | relative | absolute | fixed | sticky;",
+      "explanation": "Definitions:\n- static: default\n- relative: stays in flow, can offset itself\n- absolute: removed from flow, positioned relative to nearest positioned ancestor\n- fixed: pinned to viewport\n- sticky: acts relative until scroll threshold, then sticks\n\nUse position carefully\u2014most modern layouts use flex/grid instead of heavy absolute positioning.",
+      "diagram": "",
+      "example": "<div class=\"wrap\">\n  <div class=\"badge\">Sticky</div>\n  <p>Scroll...</p>\n  <p style=\"height:420px\">More content</p>\n</div>\n<style>\n.wrap{border:1px solid rgba(0,0,0,.12);padding:10px}\n.badge{position:sticky;top:0;background:rgba(30,107,214,.10);padding:8px;border-radius:999px;width:max-content}\n</style>",
+      "output": "The badge sticks to top while you scroll inside the container.",
+      "tips": []
+    },
+    {
+      "id": "css-animations",
+      "courseId": "css",
+      "title": "Animations",
+      "concept": "Animations use @keyframes to change properties over time.",
+      "syntax": "@keyframes name { from{...} to{...} }\n.el{ animation: name 1s ease infinite; }",
+      "explanation": "Animations are useful for loaders and small attention cues. Keep them subtle. For best performance, animate transform/opacity rather than width/left/top.",
+      "diagram": "",
+      "example": "<div class=\"dot\"></div>\n<style>\n.dot{width:14px;height:14px;border-radius:50%;background:rgba(30,107,214,.70);animation:bounce .8s ease-in-out infinite;}\n@keyframes bounce{0%,100%{transform:translateY(0)}50%{transform:translateY(-10px)}}\n</style>",
+      "output": "A dot bounces up and down.",
+      "tips": []
+    },
+    {
+      "id": "css-variables",
+      "courseId": "css",
+      "title": "CSS Variables",
+      "concept": "CSS variables (--name) store reusable values and create consistent design systems.",
+      "syntax": ":root{ --blue:#1e6bd6; }\n.btn{ color: var(--blue); }",
+      "explanation": "Variables help you:\n- Keep consistent colors/spacing\n- Switch themes easily\n- Avoid repeating values everywhere\n\nDefine variables in :root for global use or inside components for local scope.",
+      "diagram": "",
+      "example": "<button class=\"btn\">Button</button>\n<style>\n:root{--blue:#1e6bd6}\n.btn{border:1px solid rgba(30,107,214,.45);background:rgba(30,107,214,.10);color:var(--blue);padding:8px 12px;border-radius:999px}\n</style>",
+      "output": "Button uses the variable color.",
+      "tips": []
+    },
+    {
+      "id": "css-specificity",
+      "courseId": "css",
+      "title": "Specificity and Cascade",
+      "concept": "Specificity decides which CSS rule wins when multiple rules match the same element.",
+      "syntax": "Specificity order:\nInline > ID > Class/Attribute/Pseudo-class > Element",
+      "explanation": "The cascade uses:\n1) Importance (!important)\n2) Specificity (ID beats class, class beats element)\n3) Source order (later rules override earlier if same specificity)\n\nBest practices:\n- Avoid !important (makes maintenance hard)\n- Use classes for most styling\n- Keep selectors short and predictable",
+      "diagram": "",
+      "example": "<p class=\"msg\" id=\"m\">Hello</p>\n<style>\n  p{color:green}\n  .msg{color:blue}\n  #m{color:red}\n</style>",
+      "output": "Text becomes red because ID selector has highest specificity.",
+      "tips": []
+    },
+    {
+      "id": "css-modern-layout-patterns",
+      "courseId": "css",
+      "title": "Modern Layout Patterns",
+      "concept": "Modern Layout Patterns is a core topic in CSS used in real websites.",
+      "syntax": "selector {\n  property: value;\n}",
+      "explanation": "In this topic you learn what modern layout patterns means, why it is used, and how it works in practice. The key idea is to use modern layout patterns correctly so your pages are easier to build, maintain, and debug. Read the syntax, run the example, and then edit it to test different values.",
+      "diagram": "",
+      "example": "<div class=\"box\">Box</div>\n<style>\n.box{padding:12px;border:1px solid rgba(0,0,0,.12)}\n</style>",
+      "output": "A bordered box with padding.",
+      "tips": [
+        "You can edit this lesson in data/content.json to add more details."
+      ]
+    },
+    {
+      "id": "css-accessibility",
+      "courseId": "css",
+      "title": "CSS Accessibility (focus, contrast)",
+      "concept": "Accessible CSS ensures keyboard users can navigate and read content clearly.",
+      "syntax": ":focus-visible { outline: 2px solid ...; }\nEnsure contrast ratio",
+      "explanation": "Key CSS accessibility:\n- Visible focus indicator for keyboard navigation\n- Avoid removing outlines without replacement\n- Ensure text contrast against background\n- Avoid tiny text (use 14\u201316px minimum)\n- Respect prefers-reduced-motion for users sensitive to animation",
+      "diagram": "",
+      "example": "<button class=\"b\">Tab to focus</button>\n<style>\n.b{padding:10px 14px;border-radius:999px;border:1px solid rgba(0,0,0,.18);background:#fff}\n.b:focus-visible{outline:3px solid rgba(30,107,214,.55);outline-offset:2px}\n</style>",
+      "output": "Tabbing to the button shows a clear focus ring.",
+      "tips": []
+    },
+    {
+      "id": "css-performance",
+      "courseId": "css",
+      "title": "Performance",
+      "concept": "Performance is a core topic in CSS used in real websites.",
+      "syntax": "selector {\n  property: value;\n}",
+      "explanation": "In this topic you learn what performance means, why it is used, and how it works in practice. The key idea is to use performance correctly so your pages are easier to build, maintain, and debug. Read the syntax, run the example, and then edit it to test different values.",
+      "diagram": "",
+      "example": "<div class=\"box\">Box</div>\n<style>\n.box{padding:12px;border:1px solid rgba(0,0,0,.12)}\n</style>",
+      "output": "A bordered box with padding.",
+      "tips": [
+        "You can edit this lesson in data/content.json to add more details."
+      ]
+    },
+    {
+      "id": "js-datatypes",
+      "courseId": "js",
+      "title": "Data Types",
+      "concept": "JavaScript types include primitives (string, number, boolean, null, undefined, bigint, symbol) and objects.",
+      "syntax": "typeof value\nArray.isArray(value)",
+      "explanation": "Primitives store a single value. Objects store collections of properties. Arrays and functions are objects. Use typeof for type checks, and Array.isArray for arrays. Note: typeof null is 'object' (historical quirk).",
+      "example": "<script>\nconst v = [ 'hi', 12, true, null, undefined, {a:1}, [1,2] ];\nconst rows = v.map(x=>`${String(x)} \u2192 typeof: ${typeof x} \u2192 array: ${Array.isArray(x)}`);\ndocument.body.textContent = '<pre>'+rows.join('\\n')+'</pre>';\n</script>",
+      "output": "Displays each value with typeof and array check.",
+      "tips": [
+        "Use strict equality (===) to avoid type coercion bugs."
+      ],
+      "diagram": ""
+    },
+    {
+      "id": "js-operators",
+      "courseId": "js",
+      "title": "Operators",
+      "concept": "Operators perform calculations, comparisons, boolean logic, and assignments.",
+      "syntax": "Arithmetic: + - * / % **\nComparison: === !== > < >= <=\nLogical: && || !\nAssignment: = += -= *= /=\nTernary: cond ? a : b",
+      "explanation": "Operators (with clear types + examples)\n\n## In simple words\nAn **operator** is a symbol that performs an action on values (add, compare, combine conditions, etc.).\n\n## Main types of operators\n**1) Arithmetic:** +  -  *  /  %  **\n**2) Assignment:** =  +=  -=  *=  /=  ++  --\n**3) Comparison:** ===  !==  >  <  >=  <=\n**4) Logical:** &&  ||  !\n**5) Ternary:** condition ? value1 : value2\n**6) Modern helpers:** ?? (nullish), ?. (optional chaining)\n\n## Examples\nArithmetic: total = price * qty\nComparison: age >= 18\nLogical: isLoggedIn && hasPermission\nTernary: isAdult ? 'Adult' : 'Minor'\n\n## Common mistakes\n- Using == instead of === (causes unexpected type conversions).\n- Using + with strings accidentally ('10' + 1 becomes '101').",
+      "example": "const price = 50;\nconst qty = 3;\nconst total = price * qty;\n\nconst age = 17;\nconst label = (age >= 18) ? \"Adult\" : \"Minor\";\n\nconst ok = (total > 100) && (label === \"Minor\");\n\nconst pre = document.createElement('pre');\npre.textContent =\n  `total = ${total}\\n` +\n  `label = ${label}\\n` +\n  `ok = ${ok}`;\ndocument.body.appendChild(pre);",
+      "output": "Shows total=150, label=Minor, ok=true (because total>100 and label is Minor).",
+      "tips": [
+        "Prefer === and !==.",
+        "Use ?? and ?. for modern safe code (covered later)."
+      ],
+      "diagram": ""
+    },
+    {
+      "id": "js-conditionals",
+      "courseId": "js",
+      "title": "Conditionals (if / else / switch)",
+      "concept": "Conditionals run different code based on decisions.",
+      "syntax": "if (cond) { }\nelse if (cond2) { }\nelse { }\n\nswitch(value){\n  case 'a': break;\n  default: break;\n}",
+      "explanation": "Use if/else for ranges and complex conditions. Use switch for matching a single value against multiple exact cases. Conditions are built using comparison and logical operators.",
+      "example": "<script>\nconst day = 'Mon';\nlet msg;\nswitch(day){\n  case 'Sat':\n  case 'Sun': msg='Weekend'; break;\n  default: msg='Weekday';\n}\ndocument.body.textContent = msg;\n</script>",
+      "output": "Shows: Weekday",
+      "tips": [
+        "Prefer readable conditions over clever one-liners."
+      ],
+      "diagram": ""
+    },
+    {
+      "id": "js-loops",
+      "courseId": "js",
+      "title": "Loops Overview",
+      "concept": "Loops repeat code. JS provides several loop types for different needs.",
+      "syntax": "for(...)\nwhile(...)\ndo...while(...)\nfor...of\nfor...in\nforEach / map / filter",
+      "explanation": "Pick loops based on what you are iterating: arrays/strings \u2192 for...of, objects \u2192 for...in or Object.keys(). For transformation use map/filter/reduce. Also learn break/continue.",
+      "example": "<script>\nconst nums=[1,2,3,4];\nconst evens=nums.filter(n=>n%2===0);\ndocument.body.textContent = 'Evens: ' + evens.join(', ');\n</script>",
+      "output": "Shows: Evens: 2, 4",
+      "tips": [
+        "Use map/filter for readable data transformations."
+      ],
+      "diagram": ""
+    },
+    {
+      "id": "js-arrays",
+      "courseId": "js",
+      "title": "Arrays",
+      "concept": "Arrays store ordered lists of values and provide powerful methods.",
+      "syntax": "const a = [1,2,3];\na.push(4)\na.pop()\na.map(fn)\na.filter(fn)\na.reduce(fn, init)",
+      "explanation": "Arrays (from scratch)\n\n## In simple words\nAn **array** is a list of values stored in order.\n\n## Where arrays are used\n- Course list, lesson list, to\u2011do items, products in cart, comments, API results.\n\n## Important ideas\n- Arrays start at index **0**.\n- Use **length** to know how many items.\n- Arrays can store mixed types, but real projects usually keep a consistent type.\n\n## Common operations (types)\n**Add/Remove:** push, pop, shift, unshift\n**Search:** includes, indexOf, find\n**Transform:** map, filter, reduce\n**Loop:** for, for...of, forEach\n\n## Examples\n1) Add a new course\n2) Filter courses that contain 'S'\n3) Make a new list using map",
+      "example": "const courses = [\"HTML\", \"CSS\", \"JavaScript\"];\ncourses.push(\"React\");\n\nconst containsS = courses.filter(c => c.includes(\"S\"));\nconst short = courses.map(c => c.slice(0, 2));\n\nconst pre = document.createElement('pre');\npre.textContent =\n  `All: ${courses.join(\", \")}\\n` +\n  `Contains 'S': ${containsS.join(\", \")}\\n` +\n  `First 2 letters: ${short.join(\", \")}`;\ndocument.body.appendChild(pre);",
+      "output": "Shows the updated list, filtered list, and mapped list.",
+      "tips": [
+        "Prefer non-mutating methods for predictable code.",
+        "Use slice() instead of splice() when you want to keep original array."
+      ],
+      "diagram": ""
+    },
+    {
+      "id": "js-objects",
+      "courseId": "js",
+      "title": "Objects",
+      "concept": "Objects store data as key/value pairs. They represent real-world entities like users, products, settings.",
+      "syntax": "const obj = { key: value };\nobj.key\nobj['key']",
+      "explanation": "Objects (from scratch)\n\n## In simple words\nAn **object** groups related data using **key \u2192 value** pairs.\n\n## Why objects are used\n- Real data comes as objects: user, product, settings, lesson, API response.\n\n## Ways to access properties\n- Dot notation: user.name\n- Bracket notation: user[key] (when key is stored in a variable)\n\n## Common object tasks\n- Add/update properties\n- Loop keys using Object.keys / Object.entries\n- Copy/merge using spread: {...a, ...b}\n\n## Example\nCreate a user record and print a formatted sentence.",
+      "example": "const user = { name: \"Asha\", age: 19 };\nuser.city = \"Hyderabad\";\n\nconst lines = [];\nfor (const [k, v] of Object.entries(user)) {\n  lines.push(k + \": \" + v);\n}\n\nconst pre = document.createElement('pre');\npre.textContent = lines.join(\"\\n\");\ndocument.body.appendChild(pre);",
+      "output": "Shows name, age, and city as key:value lines.",
+      "tips": [
+        "Prefer const for objects; mutate properties as needed.",
+        "Use Object.keys/values/entries for iteration."
+      ],
+      "diagram": ""
+    },
+    {
+      "id": "js-events",
+      "courseId": "js",
+      "title": "Events (click, input, submit)",
+      "concept": "Events let your page respond to user actions.",
+      "syntax": "el.addEventListener('eventName', handler)\n\nCommon: click, input, change, submit, keydown",
+      "explanation": "Add listeners to elements to run code when something happens. For forms, listen to submit and call preventDefault() to stop page refresh. Use input for live typing updates.",
+      "example": "<form id=\"f\">\n  <input id=\"t\" placeholder=\"Type...\">\n  <button>Send</button>\n</form>\n<p id=\"out\"></p>\n<script>\nconst f=document.getElementById('f');\nconst t=document.getElementById('t');\nconst out=document.getElementById('out');\n\nt.addEventListener('input',()=> out.textContent = 'Live: ' + t.value);\n\nf.addEventListener('submit',(e)=>{\n  e.preventDefault();\n  out.textContent = 'Submitted: ' + t.value;\n});\n</script>",
+      "output": "Typing updates live text; submitting shows final text without refreshing.",
+      "tips": [
+        "Use one listener with event delegation for big lists (next lesson)."
+      ],
+      "diagram": ""
+    },
+    {
+      "id": "js-async-await",
+      "courseId": "js",
+      "title": "Async/Await",
+      "concept": "async/await makes Promise-based code look like synchronous code.",
+      "syntax": "async function fn(){\n  try {\n    const v = await promise;\n  } catch(e) {}\n}",
+      "explanation": "await pauses inside async function until the promise resolves. Use try/catch to handle rejected promises. This is the most common style for real web apps.",
+      "example": "<script>\nconst wait = (ms)=> new Promise(r=>setTimeout(r,ms));\nasync function run(){\n  await wait(400);\n  document.body.textContent = 'Step 1';\n  await wait(400);\n  document.body.textContent = 'Step 2';\n}\nrun();\n</script>",
+      "output": "Text changes from Step 1 to Step 2 with delays.",
+      "tips": [
+        "Never use await at top-level in older browsers; wrap inside async function/module."
+      ],
+      "diagram": ""
+    },
+    {
+      "id": "js-promises",
+      "courseId": "js",
+      "title": "Promises",
+      "concept": "A Promise represents a value that will be available in the future (async result).",
+      "syntax": "new Promise((resolve, reject) => { ... })\np.then(...).catch(...)",
+      "explanation": "Promises simplify async flows like fetching data. Resolve means success; reject means failure. Promises can be chained and combined with Promise.all for parallel tasks.",
+      "example": "<script>\nconst p = new Promise((resolve)=> setTimeout(()=>resolve('Done!'), 800));\np.then(msg => document.body.textContent = msg);\n</script>",
+      "output": "After ~0.8s, shows: Done!",
+      "tips": [
+        "Use async/await for cleaner code (next lesson)."
+      ],
+      "diagram": ""
+    },
+    {
+      "id": "js-modules",
+      "courseId": "js",
+      "title": "Modules (import / export)",
+      "concept": "Modules let you split code into files and reuse functions cleanly.",
+      "syntax": "// in math.js\nexport function add(a,b){...}\n\n// in app.js\nimport { add } from './math.js';",
+      "explanation": "Modern browsers support ES modules using <script type='module'>. This prevents global pollution and helps structure real projects. Modules load with CORS rules, so use a local server.",
+      "example": "<!-- Example structure (conceptual) -->\n<script type=\"module\">\n  // import { add } from './math.js'\n  const add = (a,b)=>a+b;\n  document.body.textContent = add(2,3);\n</script>",
+      "output": "Shows 5 (simulating an imported function).",
+      "tips": [
+        "Always use a local server for modules (not file://).",
+        "Modules are deferred by default."
+      ],
+      "diagram": ""
+    },
+    {
+      "id": "js-storage",
+      "courseId": "js",
+      "title": "Web Storage (localStorage / sessionStorage)",
+      "concept": "Web Storage saves small key/value data in the browser.",
+      "syntax": "localStorage.setItem(key, value)\nlocalStorage.getItem(key)\nlocalStorage.removeItem(key)",
+      "explanation": "localStorage persists after refresh; sessionStorage clears when tab closes. Values are stored as strings, so use JSON for objects. Do not store sensitive data like passwords.",
+      "example": "<button id=\"save\">Save Theme</button>\n<button id=\"load\">Load Theme</button>\n<p id=\"out\"></p>\n<script>\nconst out=document.getElementById('out');\ndocument.getElementById('save').onclick=()=>{\n  localStorage.setItem('theme','light');\n  out.textContent='Saved theme=light';\n};\ndocument.getElementById('load').onclick=()=>{\n  out.textContent='Loaded theme=' + localStorage.getItem('theme');\n};\n</script>",
+      "output": "Shows saved and loaded theme text.",
+      "tips": [
+        "Use JSON.stringify/parse for arrays and objects."
+      ],
+      "diagram": ""
+    },
+    {
+      "id": "js-error-handling",
+      "courseId": "js",
+      "title": "Error Handling (try/catch)",
+      "concept": "Error handling prevents crashes and helps show useful messages.",
+      "syntax": "try { ... }\ncatch(e) { ... }\nfinally { ... }",
+      "explanation": "Use try/catch for code that might throw errors (JSON.parse, fetch with await). In async code, wrap awaits in try/catch. Always show friendly UI messages in real sites.",
+      "example": "<script>\ntry{\n  JSON.parse('{bad json}');\n}catch(e){\n  document.body.textContent = 'Parse failed: ' + e.message;\n}\n</script>",
+      "output": "Shows an error message about invalid JSON.",
+      "tips": [
+        "Don\u2019t hide errors; log them in console for debugging."
+      ],
+      "diagram": ""
+    },
+    {
+      "id": "js-performance",
+      "courseId": "js",
+      "title": "Performance Basics",
+      "concept": "Performance means fast loading and smooth interaction.",
+      "syntax": "Avoid heavy DOM loops\nPrefer requestAnimationFrame for animations\nDebounce input handlers",
+      "explanation": "Common slowdowns: too many DOM updates, large reflows, heavy work on each scroll/input event. Use batching, requestAnimationFrame for animations, and debounce for frequent events.",
+      "example": "<input id=\"t\" placeholder=\"Type quickly\">\n<p id=\"out\"></p>\n<script>\nconst t=document.getElementById('t');\nconst out=document.getElementById('out');\nlet id;\nt.addEventListener('input',()=>{\n  clearTimeout(id);\n  id=setTimeout(()=>{ out.textContent='Debounced: '+t.value; }, 300);\n});\n</script>",
+      "output": "Output updates only after you stop typing for ~300ms.",
+      "tips": [
+        "Measure with DevTools Performance panel.",
+        "Optimize only when needed (don\u2019t guess)."
+      ],
+      "diagram": ""
+    },
+    {
+      "id": "html-comments",
+      "courseId": "html",
+      "title": "Comments",
+      "concept": "Comments let you leave notes in HTML that do not appear on the page.",
+      "syntax": "<!-- This is a comment -->",
+      "explanation": "Comments are helpful during development for notes and temporary disabling of code. Users can still see comments by viewing page source, so do not place passwords or private data in comments.",
+      "diagram": "",
+      "example": "<!-- Navigation -->\n<nav>\n  <a href=\"#\">Home</a>\n</nav>",
+      "output": "Nothing changes visually; the comment is only in the source code.",
+      "tips": []
+    },
+    {
+      "id": "html-block-inline",
+      "courseId": "html",
+      "title": "Block vs Inline Elements",
+      "concept": "Block elements start on a new line; inline elements flow within text.",
+      "syntax": "Block: <div> <p> <h1>\nInline: <span> <a> <strong>",
+      "explanation": "Block elements typically take full available width and stack vertically. Inline elements do not start a new line and only take the space needed.\n\nThis affects layout and styling:\n- block elements respect width/height\n- inline elements ignore width/height (usually)\n- inline-block combines inline flow with block sizing",
+      "diagram": "",
+      "example": "<p>Inline: <strong>bold</strong> and <a href=\"#\">link</a>.</p>\n<div>Block div 1</div>\n<div>Block div 2</div>",
+      "output": "Inline parts appear on same line; divs stack on separate lines.",
+      "tips": []
+    },
+    {
+      "id": "html-classes-ids",
+      "courseId": "html",
+      "title": "Classes and IDs",
+      "concept": "Classes and IDs identify elements for styling (CSS) and scripting (JS).",
+      "syntax": "class=\"name\"\nid=\"uniqueName\"",
+      "explanation": "Use classes for reusable styling shared by many elements. Use IDs for one unique element on the page.\n\nCSS:\n- .className selects a class\n- #idName selects an id\n\nJavaScript commonly uses IDs for quick selection and classes for groups.",
+      "diagram": "",
+      "example": "<h2 id=\"top\">Page</h2>\n<p class=\"note\">Important note.</p>\n<p class=\"note\">Another note.</p>",
+      "output": "Paragraphs share the class; heading has unique id.",
+      "tips": []
+    },
+    {
+      "id": "html-iframes",
+      "courseId": "html",
+      "title": "Iframes",
+      "concept": "An iframe embeds another page inside your page.",
+      "syntax": "<iframe src=\"https://example.com\" title=\"Example\"></iframe>",
+      "explanation": "Use iframes for embeds (maps, videos). Always include title for accessibility. Some websites prevent embedding using security headers (X-Frame-Options/CSP).",
+      "diagram": "",
+      "example": "<iframe\n  src=\"https://www.wikipedia.org\"\n  title=\"Wikipedia\"\n  width=\"100%\" height=\"220\"\n></iframe>",
+      "output": "Shows embedded content if allowed.",
+      "tips": []
+    },
+    {
+      "id": "html-meta-viewport",
+      "courseId": "html",
+      "title": "Meta Viewport",
+      "concept": "The viewport meta tag makes pages responsive on mobile.",
+      "syntax": "<meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">",
+      "explanation": "Mobile browsers need viewport settings to render layouts correctly. With the viewport meta tag, CSS media queries and responsive designs work as expected.",
+      "diagram": "",
+      "example": "<head>\n  <meta charset=\"utf-8\">\n  <meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">\n</head>",
+      "output": "Page scales correctly on mobile screens.",
+      "tips": []
+    },
+    {
+      "id": "html-input-types",
+      "courseId": "html",
+      "title": "Input Types",
+      "concept": "Input types help browsers give better keyboards, validation, and UI.",
+      "syntax": "<input type=\"text\">\n<input type=\"email\">\n<input type=\"password\">\n<input type=\"number\">",
+      "explanation": "Input Types (with clear list + purpose)\n\n## In simple words\n<input> can behave in many ways depending on its **type**.\n\n## Most used input types\n- text: normal text\n- email: email format + email keyboard on mobile\n- password: hides characters\n- number: numeric input\n- date: date picker\n- checkbox: true/false\n- radio: choose one option\n- file: upload files\n- range: slider\n\n## Why type matters\n- Better validation\n- Better mobile keyboard\n- Better user experience\n\n## Example\nA mini signup form using correct input types.",
+      "diagram": "",
+      "example": "<form>\n  <label>Email <input type=\"email\" required></label><br>\n  <label>Password <input type=\"password\" required></label><br>\n  <label>Age <input type=\"number\" min=\"1\" max=\"120\"></label><br>\n  <button type=\"submit\">Create account</button>\n</form>",
+      "output": "Shows a form. Browser blocks submit if email/password is invalid or missing.",
+      "tips": []
+    },
+    {
+      "id": "js-loop-for",
+      "courseId": "js",
+      "title": "for Loop",
+      "concept": "A for loop is best when you need a counter or index.",
+      "syntax": "for (let i = 0; i < limit; i++) {\n  // code\n}",
+      "explanation": "The for loop has 3 parts: initialization, condition, and step. It repeats while the condition is true. Commonly used for indexed access in arrays.",
+      "example": "<script>\nconst arr = ['HTML', 'CSS', 'JS'];\nlet out = '';\nfor (let i = 0; i < arr.length; i++) {\n  out += `${i}: ${arr[i]}<br>`;\n}\ndocument.body.textContent = out;\n</script>",
+      "output": "Lists each item with its index: 0: HTML, 1: CSS, 2: JS",
+      "tips": [
+        "Use i < arr.length (not <=).",
+        "If you don't need index, use for...of."
+      ],
+      "diagram": ""
+    },
+    {
+      "id": "js-loop-while",
+      "courseId": "js",
+      "title": "while Loop",
+      "concept": "A while loop repeats as long as a condition remains true.",
+      "syntax": "while (condition) {\n  // code\n}",
+      "explanation": "Use while when you don\u2019t know the number of iterations in advance (e.g., keep reading input until valid). Always make sure the condition can become false, otherwise it becomes an infinite loop.",
+      "example": "<script>\nlet n = 1;\nlet out = '';\nwhile (n <= 5) {\n  out += `n = ${n}<br>`;\n  n++;\n}\ndocument.body.textContent = out;\n</script>",
+      "output": "Shows n = 1 to n = 5",
+      "tips": [
+        "Update variables inside the loop to avoid infinite loops."
+      ],
+      "diagram": ""
+    },
+    {
+      "id": "js-loop-do-while",
+      "courseId": "js",
+      "title": "do...while Loop",
+      "concept": "do...while runs the body at least once, then checks the condition.",
+      "syntax": "do {\n  // code\n} while (condition);",
+      "explanation": "This loop is useful when you must run something once before checking (example: show a menu at least once, then continue based on user choice).",
+      "example": "<script>\nlet count = 0;\nlet out = '';\ndo {\n  out += `Run #${count + 1}<br>`;\n  count++;\n} while (count < 3);\n\ndocument.body.textContent = out;\n</script>",
+      "output": "Shows Run #1, Run #2, Run #3",
+      "tips": [
+        "Use it when 'at least once' behavior is required."
+      ],
+      "diagram": ""
+    },
+    {
+      "id": "js-loop-for-of",
+      "courseId": "js",
+      "title": "for...of Loop",
+      "concept": "for...of iterates over values of an iterable (arrays, strings, maps, NodeLists).",
+      "syntax": "for (const value of iterable) {\n  // value is each item\n}",
+      "explanation": "for...of is clean and readable for arrays/strings. It returns the item (value), not the index. If you need index too, use entries().",
+      "example": "<script>\nconst word = 'CODE';\nlet out = '';\nfor (const ch of word) {\n  out += ch + ' ';\n}\ndocument.body.textContent = out;\n</script>",
+      "output": "Shows: C O D E",
+      "tips": [
+        "Use array.entries() if you need index + value."
+      ],
+      "diagram": ""
+    },
+    {
+      "id": "js-loop-for-in",
+      "courseId": "js",
+      "title": "for...in Loop",
+      "concept": "for...in iterates over the keys of an object (property names).",
+      "syntax": "for (const key in object) {\n  // key is property name\n}",
+      "explanation": "Use for...in for plain objects. Avoid for...in on arrays (it iterates keys and inherited properties). For arrays use for...of or normal for loop.",
+      "example": "<script>\nconst user = { name: 'Asha', role: 'Developer', city: 'Chennai' };\nlet out = '';\nfor (const k in user) {\n  out += `${k}: ${user[k]}<br>`;\n}\ndocument.body.textContent = out;\n</script>",
+      "output": "Shows each key and value (name, role, city).",
+      "tips": [
+        "For safety you can check Object.hasOwn(user, k) before using user[k]."
+      ],
+      "diagram": ""
+    },
+    {
+      "id": "js-loop-foreach",
+      "courseId": "js",
+      "title": "Array forEach()",
+      "concept": "forEach runs a function once for each array item.",
+      "syntax": "array.forEach((item, index, array) => {\n  // code\n});",
+      "explanation": "forEach is great for performing an action for each item. It does not return a new array (use map for that). You cannot break out of forEach like a normal loop.",
+      "example": "<script>\nconst prices = [10, 20, 30];\nlet total = 0;\nprices.forEach(p => total += p);\ndocument.body.textContent = `Total: ${total}`;\n</script>",
+      "output": "Shows: Total: 60",
+      "tips": [
+        "Use map/filter when you want a transformed array.",
+        "Use for...of if you need break/continue."
+      ],
+      "diagram": ""
+    },
+    {
+      "id": "js-break-continue",
+      "courseId": "js",
+      "title": "break and continue",
+      "concept": "break stops a loop early; continue skips the current iteration and moves to the next one.",
+      "syntax": "break;\ncontinue;",
+      "explanation": "Use break when you found what you need (e.g., search). Use continue to skip unwanted cases (e.g., skip empty inputs).",
+      "example": "<script>\nconst nums = [1,2,3,4,5,6];\nlet out = 'Odd numbers until 5:<br>';\nfor (const n of nums) {\n  if (n % 2 === 0) continue; // skip evens\n  out += n + '<br>';\n  if (n === 5) break; // stop early\n}\ndocument.body.textContent = out;\n</script>",
+      "output": "Shows 1, 3, 5 (stops after 5).",
+      "tips": [
+        "Avoid too many continues\u2014keep logic readable."
+      ],
+      "diagram": ""
+    },
+    {
+      "id": "js-what-is-js",
+      "courseId": "js",
+      "title": "What is JavaScript?",
+      "concept": "JavaScript is the programming language of the web used to add logic and interactivity to pages.",
+      "syntax": "/* JS runs in the browser */\nconsole.log('Hello');",
+      "explanation": "JavaScript runs inside the browser engine (Chrome: V8, Firefox: SpiderMonkey). It can read/change the DOM, respond to user actions, and communicate with servers using HTTP APIs. JavaScript also runs on servers (Node.js), but in this course we focus on browser JavaScript for websites.",
+      "example": "<script>\nconsole.log('JavaScript is running');\ndocument.body.textContent = '<h2>Hello from JavaScript</h2>';\n</script>",
+      "output": "Shows \u201cHello from JavaScript\u201d on the page and logs a message in the console.",
+      "tips": [
+        "Open DevTools (F12) \u2192 Console to see logs.",
+        "Keep JS in external .js files for real projects."
+      ],
+      "diagram": ""
+    },
+    {
+      "id": "js-add-js-to-page",
+      "courseId": "js",
+      "title": "Add JavaScript to a Web Page",
+      "concept": "You can add JavaScript using inline scripts or external files.",
+      "syntax": "<!-- Inline -->\n<script>/* code */</script>\n\n<!-- External -->\n<script src=\"app.js\"></script>",
+      "explanation": "Inline scripts are quick for testing but external files are better for real websites (cache, clean code, reuse). Place scripts at the end of body or use defer so HTML loads first.",
+      "example": "<!doctype html>\n<h2>External JS</h2>\n<p id=\"msg\"></p>\n<script>\n  document.getElementById('msg').textContent = 'Loaded!';\n</script>",
+      "output": "The paragraph shows \u201cLoaded!\u201d.",
+      "tips": [
+        "Use <script defer src='app.js'></script> in <head> for clean loading order."
+      ],
+      "diagram": ""
+    },
+    {
+      "id": "js-console",
+      "courseId": "js",
+      "title": "Console, Errors, and Debugging",
+      "concept": "The console helps you print values, see errors, and debug step-by-step.",
+      "syntax": "console.log(value)\nconsole.warn(message)\nconsole.error(message)\ndebugger;",
+      "explanation": "Use console.log to inspect variables. If something fails, check the Console for red errors. The debugger statement pauses execution so you can inspect variables and call stack.",
+      "example": "<script>\nconst user = {name:'Asha', score: 92};\nconsole.log('User:', user);\nconsole.warn('This is a warning');\n// debugger; // uncomment to pause\n</script>",
+      "output": "Console shows the logged object and warning.",
+      "tips": [
+        "Read error messages carefully\u2014they tell line number + reason.",
+        "Use DevTools Sources tab for breakpoints."
+      ],
+      "diagram": ""
+    },
+    {
+      "id": "js-scope",
+      "courseId": "js",
+      "title": "Scope (Global, Function, Block)",
+      "concept": "Scope decides where a variable can be accessed.",
+      "syntax": "let a = 1; // global\nfunction fn(){ let b = 2; }\nif(true){ let c = 3; }",
+      "explanation": "Global variables can be accessed from anywhere but can create conflicts. Function scope limits variables to a function. Block scope (let/const) limits variables to { } blocks such as if/for. Using block scope prevents many bugs.",
+      "example": "<script>\nlet x = 'global';\nfunction test(){\n  let y = 'function';\n  if(true){\n    let z = 'block';\n    document.body.textContent = x + ' / ' + y + ' / ' + z;\n  }\n}\ntest();\n</script>",
+      "output": "Shows: global / function / block",
+      "tips": [
+        "Avoid polluting global scope; wrap code in modules or functions."
+      ],
+      "diagram": ""
+    },
+    {
+      "id": "js-hoisting",
+      "courseId": "js",
+      "title": "Hoisting",
+      "concept": "Hoisting means declarations are processed before code runs (important for var and function declarations).",
+      "syntax": "console.log(x); // undefined\nvar x = 10;\n\nsay();\nfunction say(){ ... }",
+      "explanation": "var declarations are hoisted (created) and initialized to undefined, which can surprise you. let/const are also hoisted but not initialized until the declaration line (temporal dead zone). Function declarations are hoisted fully.",
+      "example": "<script>\ntry{\n  console.log(a);\n  let a = 10;\n}catch(e){\n  document.body.textContent = e.message;\n}\n</script>",
+      "output": "Shows an error message about accessing 'a' before initialization.",
+      "tips": [
+        "Use let/const and declare variables at the top of their scope for clarity."
+      ],
+      "diagram": ""
+    },
+    {
+      "id": "js-type-conversion",
+      "courseId": "js",
+      "title": "Type Conversion (String/Number/Boolean)",
+      "concept": "Type conversion turns one type into another. JavaScript also does implicit coercion in some operations.",
+      "syntax": "String(x)\nNumber(x)\nBoolean(x)\n\n// implicit examples\n'5' + 1  // '51'\n'5' - 1  // 4",
+      "explanation": "Explicit conversion is clearer and safer. Implicit conversion happens with operators like + (string concatenation) and comparisons. Learn truthy/falsy values: false, 0, -0, 0n, '', null, undefined, NaN are falsy; everything else is truthy.",
+      "example": "<script>\nconst a = '5';\nconst b = Number(a) + 1;\nconst c = Boolean('');\ndocument.body.textContent = `<pre>Number('5')+1 = ${b}\\nBoolean('') = ${c}</pre>`;\n</script>",
+      "output": "Shows: Number('5')+1 = 6 and Boolean('') = false",
+      "tips": [
+        "Avoid == unless you know coercion rules; prefer ===."
+      ],
+      "diagram": ""
+    },
+    {
+      "id": "js-strings",
+      "courseId": "js",
+      "title": "Strings",
+      "concept": "Strings store text. You can join, search, slice, and format strings.",
+      "syntax": "const s = 'Hello';\n`say ${name}`\nstr.length\nstr.includes('x')\nstr.slice(start,end)",
+      "explanation": "Use template literals (`...`) for easier formatting and multi-line strings. Common methods: includes, startsWith, endsWith, toLowerCase, trim, slice, replace, split.",
+      "example": "<script>\nconst name='Ravi';\nconst msg=`Hello, ${name}!`;\nconst words='  HTML CSS JS  '.trim().split(' ');\ndocument.body.textContent = `<pre>${msg}\\nWords: ${JSON.stringify(words)}</pre>`;\n</script>",
+      "output": "Shows greeting and parsed words array.",
+      "tips": [
+        "Use trim() for user input.",
+        "Use split/join for simple conversions."
+      ],
+      "diagram": ""
+    },
+    {
+      "id": "js-numbers",
+      "courseId": "js",
+      "title": "Numbers & Math",
+      "concept": "Numbers represent integers and decimals. Use Math for common calculations.",
+      "syntax": "Number.isNaN(x)\nMath.round(x)\nMath.floor(x)\nMath.ceil(x)\nMath.random()",
+      "explanation": "JavaScript uses floating-point numbers. Be careful with decimal precision (0.1 + 0.2). Use Number.isNaN and toFixed for display. Use Math.random for simple random numbers.",
+      "example": "<script>\nconst x = 4.7;\nconst r = {\n  round: Math.round(x),\n  floor: Math.floor(x),\n  ceil: Math.ceil(x),\n  random1to6: Math.floor(Math.random()*6)+1\n};\nconst pre=document.createElement('pre');\npre.textContent=JSON.stringify(JSON.stringify(r, null, 2), null, 2);\ndocument.body.appendChild(pre);\n</script>",
+      "output": "Shows rounding results and a random dice number.",
+      "tips": [
+        "For money, store values in cents (integers) to avoid floating rounding issues."
+      ],
+      "diagram": ""
+    },
+    {
+      "id": "js-function-params",
+      "courseId": "js",
+      "title": "Parameters, Default Values, Rest",
+      "concept": "Functions can have default parameters and rest parameters for variable arguments.",
+      "syntax": "function fn(a=0,b=0){...}\nfunction sum(...nums){...}",
+      "explanation": "Default parameters are used when an argument is missing/undefined. Rest parameters collect remaining arguments into an array. This is useful for flexible utilities.",
+      "example": "<script>\nfunction greet(name='Guest'){ return `Hi, ${name}`; }\nfunction sum(...nums){ return nums.reduce((a,b)=>a+b,0); }\ndocument.body.textContent = `${greet()}<br>${greet('Asha')}<br>sum(1,2,3,4)=${sum(1,2,3,4)}`;\n</script>",
+      "output": "Shows greetings and sum result.",
+      "tips": [
+        "Rest parameters must be last in the parameter list."
+      ],
+      "diagram": ""
+    },
+    {
+      "id": "js-arrow-vs-function",
+      "courseId": "js",
+      "title": "Arrow Functions vs Function Declarations",
+      "concept": "Arrow functions are shorter and handle 'this' differently.",
+      "syntax": "function f(){ }\nconst g = () => { }",
+      "explanation": "Arrow functions do not have their own this; they inherit it from the surrounding scope. For object methods that use this, prefer function() syntax or method shorthand. For callbacks, arrow functions are usually best.",
+      "example": "<script>\nconst obj = {\n  name:'LearnWeb',\n  normal(){ return this.name; },\n  arrow: () => this?.name\n};\ndocument.body.textContent = `normal(): ${obj.normal()}<br>arrow(): ${obj.arrow()}`;\n</script>",
+      "output": "normal() shows 'LearnWeb'. arrow() usually shows undefined because 'this' is not obj.",
+      "tips": [
+        "Use arrow functions for callbacks.",
+        "Use normal functions for methods that need this."
+      ],
+      "diagram": ""
+    },
+    {
+      "id": "js-array-methods",
+      "courseId": "js",
+      "title": "Array Methods (map, filter, find, some, every)",
+      "concept": "Modern array methods make code shorter and clearer.",
+      "syntax": "arr.map(fn)\narr.filter(fn)\narr.find(fn)\narr.some(fn)\narr.every(fn)",
+      "explanation": "map transforms items, filter keeps matching items, find returns first match (or undefined). some checks if any item matches; every checks if all match. These methods reduce the need for manual loops.",
+      "example": "<script>\nconst users=[{name:'Asha',age:18},{name:'Ravi',age:22},{name:'Neha',age:16}];\nconst adults=users.filter(u=>u.age>=18).map(u=>u.name);\nconst hasTeen=users.some(u=>u.age<18);\ndocument.body.textContent = `Adults: ${adults.join(', ')}<br>Has teen: ${hasTeen}`;\n</script>",
+      "output": "Shows adult names and whether any teen exists.",
+      "tips": [
+        "Keep callback functions short; extract into named functions when complex."
+      ],
+      "diagram": ""
+    },
+    {
+      "id": "js-array-spread",
+      "courseId": "js",
+      "title": "Spread Operator with Arrays",
+      "concept": "Spread (...) copies/merges arrays and passes items as function arguments.",
+      "syntax": "const b = [...a]\nconst c = [...a, ...b]\nfn(...a)",
+      "explanation": "Spread helps create new arrays without mutating originals. It's also used to merge arrays and expand items into function arguments.",
+      "example": "<script>\nconst a=[1,2,3];\nconst b=[...a,4];\nconst max=Math.max(...b);\ndocument.body.textContent = `b: ${b.join(', ')}<br>max: ${max}`;\n</script>",
+      "output": "Shows b: 1, 2, 3, 4 and max: 4",
+      "tips": [
+        "Spread creates a shallow copy (nested objects are shared)."
+      ],
+      "diagram": ""
+    },
+    {
+      "id": "js-object-destructuring",
+      "courseId": "js",
+      "title": "Object Destructuring",
+      "concept": "Destructuring extracts properties into variables in a clean way.",
+      "syntax": "const {name, age} = user;\nconst {name: fullName} = user;",
+      "explanation": "Destructuring reduces repetitive dot access. You can rename variables and set defaults. Very common with function parameters and API responses.",
+      "example": "<script>\nconst user={name:'Asha',age:18,city:'Chennai'};\nconst {name, city} = user;\ndocument.body.textContent = `${name} from ${city}`;\n</script>",
+      "output": "Shows: Asha from Chennai",
+      "tips": [
+        "Use defaults: const {role='Student'} = user;"
+      ],
+      "diagram": ""
+    },
+    {
+      "id": "js-object-spread",
+      "courseId": "js",
+      "title": "Spread with Objects",
+      "concept": "Object spread copies/merges objects into a new object.",
+      "syntax": "const copy = {...obj}\nconst merged = {...a, ...b}",
+      "explanation": "Object spread is useful for immutable updates (common in React and modern state management). If two objects have same key, later one wins.",
+      "example": "<script>\nconst a={name:'Ravi',role:'Dev'};\nconst b={role:'Senior Dev',city:'Chennai'};\nconst merged={...a,...b};\nconst pre=document.createElement('pre');\npre.textContent=JSON.stringify(JSON.stringify(merged,null,2), null, 2);\ndocument.body.appendChild(pre);\n</script>",
+      "output": "Shows merged object with role overwritten.",
+      "tips": [
+        "Spread is shallow: nested objects are still shared."
+      ],
+      "diagram": ""
+    },
+    {
+      "id": "js-json",
+      "courseId": "js",
+      "title": "JSON (parse / stringify)",
+      "concept": "JSON is a text format for sending data (APIs, storage).",
+      "syntax": "JSON.stringify(obj)\nJSON.parse(text)",
+      "explanation": "APIs often return JSON strings. stringify converts JS objects to JSON text. parse converts JSON text back into JS objects. JSON supports numbers, strings, booleans, arrays, objects, null (no functions, no undefined).",
+      "example": "<script>\nconst user={name:'Asha',age:18};\nconst text=JSON.stringify(user);\nconst back=JSON.parse(text);\ndocument.body.textContent = `<pre>JSON: ${text}\\nBack: ${back.name} (${back.age})</pre>`;\n</script>",
+      "output": "Shows JSON string and parsed values.",
+      "tips": [
+        "Wrap JSON.parse in try/catch for safety when input might be invalid."
+      ],
+      "diagram": ""
+    },
+    {
+      "id": "js-dom-selectors",
+      "courseId": "js",
+      "title": "DOM Selection (querySelector / querySelectorAll)",
+      "concept": "DOM selection finds elements using CSS selectors.",
+      "syntax": "document.querySelector('.class')\ndocument.querySelectorAll('li')",
+      "explanation": "querySelector returns the first match; querySelectorAll returns a NodeList. You can loop through NodeList with for...of. Use IDs for unique elements and classes for groups.",
+      "example": "<ul><li>One</li><li>Two</li></ul>\n<script>\nconst items=document.querySelectorAll('li');\nfor(const li of items){ li.style.padding='4px'; }\n</script>",
+      "output": "List items get padding (visible spacing).",
+      "tips": [
+        "Use closest() to find a parent element matching a selector."
+      ],
+      "diagram": ""
+    },
+    {
+      "id": "js-dom-create",
+      "courseId": "js",
+      "title": "Create/Remove Elements",
+      "concept": "You can create elements, set their content, and insert/remove them in the DOM.",
+      "syntax": "document.createElement('div')\nparent.appendChild(child)\nchild.remove()",
+      "explanation": "Create elements when rendering dynamic lists (todos, products). Remove nodes using remove(). For better performance, use DocumentFragment when adding many items.",
+      "example": "<div id=\"box\"></div>\n<script>\nconst box=document.getElementById('box');\nconst p=document.createElement('p');\np.textContent='Created by JS';\nbox.appendChild(p);\nsetTimeout(()=>p.remove(), 1500);\n</script>",
+      "output": "Shows text, then it disappears after 1.5 seconds.",
+      "tips": [
+        "Use fragment for big lists: const frag=document.createDocumentFragment();"
+      ],
+      "diagram": ""
+    },
+    {
+      "id": "js-dom-attributes",
+      "courseId": "js",
+      "title": "Attributes and data-*",
+      "concept": "Attributes store extra information. data-* attributes are perfect for small UI state and identifiers.",
+      "syntax": "el.getAttribute('name')\nel.setAttribute('name','value')\nel.removeAttribute('name')\nel.dataset.key = 'value'",
+      "explanation": "Attributes are used for:\n- Links/images: href/src/alt\n- Accessibility: aria-label, role\n- Custom data: data-id, data-state\n\ndataset turns data-* into properties:\ndata-user-id \u2192 el.dataset.userId\n\nBest practice:\nUse data-* for small \u201cids\u201d you need in event delegation (like delete button id).",
+      "diagram": "",
+      "example": "<button id=\"b\" data-count=\"0\">Click</button>\n<script>\nconst b=document.getElementById('b');\nb.addEventListener('click',()=>{\n  const n = Number(b.dataset.count) + 1;\n  b.dataset.count = String(n);\n  b.textContent = 'Clicks: ' + n;\n});\n</script>",
+      "output": "Button label increases with each click.",
+      "tips": []
+    },
+    {
+      "id": "js-event-delegation",
+      "courseId": "js",
+      "title": "Event Delegation",
+      "concept": "Event delegation attaches one listener to a parent to handle events from many children.",
+      "syntax": "parent.addEventListener('click', (e) => {\n  if (e.target.matches('button')) { ... }\n});",
+      "explanation": "Instead of adding listeners to many items, add one listener to the container. This is faster and works for dynamically added elements.",
+      "example": "<ul id=\"list\"></ul>\n<script>\nconst list=document.getElementById('list');\nfor(let i=1;i<=5;i++){\n  const li=document.createElement('li');\n  li.textContent = `Item ${i} <button data-i=\"${i}\">Delete</button>`;\n  list.appendChild(li);\n}\nlist.addEventListener('click',(e)=>{\n  if(e.target.matches('button')){\n    e.target.closest('li').remove();\n  }\n});\n</script>",
+      "output": "Clicking Delete removes the clicked item.",
+      "tips": [
+        "Use closest() to find the relevant parent element."
+      ],
+      "diagram": ""
+    },
+    {
+      "id": "js-event-flow",
+      "courseId": "js",
+      "title": "Event Capturing & Bubbling",
+      "concept": "Events move through the DOM in three phases: capturing \u2192 target \u2192 bubbling.",
+      "syntax": "addEventListener(type, handler, { capture: true })",
+      "explanation": "By default, listeners run in the bubbling phase. Capturing runs from top to target. Understanding this helps you control nested clicks and stopPropagation when needed.",
+      "example": "<div id=\"outer\" style=\"padding:12px;border:1px solid rgba(0,0,0,.12)\">\n  Outer\n  <button id=\"inner\">Inner button</button>\n</div>\n<script>\nconst outer=document.getElementById('outer');\nconst inner=document.getElementById('inner');\nouter.addEventListener('click',()=>console.log('outer bubble'));\nouter.addEventListener('click',()=>console.log('outer capture'), {capture:true});\ninner.addEventListener('click',()=>console.log('inner'));\n</script>",
+      "output": "Console shows capture first, then inner, then bubble.",
+      "tips": [
+        "Use e.stopPropagation() only when necessary.",
+        "Prefer delegation instead of many listeners."
+      ],
+      "diagram": "<svg viewBox=\"0 0 560 190\" xmlns=\"http://www.w3.org/2000/svg\">\n  <rect x=\"10\" y=\"10\" width=\"540\" height=\"170\" rx=\"14\" fill=\"white\" stroke=\"rgb(15 23 42 / 0.18)\"/>\n  <text x=\"280\" y=\"38\" text-anchor=\"middle\" font-family=\"ui-sans-serif\" font-weight=\"800\" fill=\"rgb(15 23 42 / 0.85)\">Event Flow</text>\n  <text x=\"280\" y=\"62\" text-anchor=\"middle\" font-family=\"ui-sans-serif\" fill=\"rgb(15 23 42 / 0.65)\">capturing \u2192 target \u2192 bubbling</text>\n  <rect x=\"70\" y=\"80\" width=\"420\" height=\"70\" rx=\"14\" fill=\"rgb(30 107 214 / 0.06)\" stroke=\"rgb(30 107 214 / 0.22)\"/>\n  <rect x=\"120\" y=\"95\" width=\"320\" height=\"40\" rx=\"12\" fill=\"white\" stroke=\"rgb(15 23 42 / 0.18)\"/>\n  <rect x=\"245\" y=\"104\" width=\"70\" height=\"22\" rx=\"10\" fill=\"rgb(30 107 214 / 0.10)\" stroke=\"rgb(30 107 214 / 0.25)\"/>\n  <text x=\"280\" y=\"120\" text-anchor=\"middle\" font-family=\"ui-sans-serif\" font-weight=\"700\" fill=\"#1e6bd6\">target</text>\n  <path d=\"M140 150 C 220 150, 220 150, 240 140\" fill=\"none\" stroke=\"rgb(15 23 42 / 0.35)\" stroke-width=\"2\"/>\n  <path d=\"M420 150 C 340 150, 340 150, 320 140\" fill=\"none\" stroke=\"rgb(15 23 42 / 0.35)\" stroke-width=\"2\"/>\n  <text x=\"130\" y=\"165\" font-family=\"ui-sans-serif\" fill=\"rgb(15 23 42 / 0.6)\">capture</text>\n  <text x=\"410\" y=\"165\" text-anchor=\"end\" font-family=\"ui-sans-serif\" fill=\"rgb(15 23 42 / 0.6)\">bubble</text>\n</svg>"
+    },
+    {
+      "id": "js-timers",
+      "courseId": "js",
+      "title": "Timers (setTimeout / setInterval)",
+      "concept": "Timers run code later or repeatedly.",
+      "syntax": "setTimeout(fn, ms)\nsetInterval(fn, ms)\nclearTimeout(id)\nclearInterval(id)",
+      "explanation": "Use setTimeout for delayed actions (toast messages). Use setInterval for repeated tasks (clock). Always clear intervals when no longer needed.",
+      "example": "<p id=\"clock\"></p>\n<script>\nconst el=document.getElementById('clock');\nlet n=0;\nconst id=setInterval(()=>{\n  n++;\n  el.textContent='Seconds: '+n;\n  if(n===5) clearInterval(id);\n},1000);\n</script>",
+      "output": "Counts seconds up to 5 and stops.",
+      "tips": [
+        "Intervals can drift; for accurate clocks use Date.now()."
+      ],
+      "diagram": ""
+    },
+    {
+      "id": "js-promise-all",
+      "courseId": "js",
+      "title": "Promise.all and Parallel Requests",
+      "concept": "Promise.all runs multiple async tasks in parallel and waits for all to finish.",
+      "syntax": "const results = await Promise.all([p1, p2, p3]);",
+      "explanation": "Use Promise.all when tasks are independent (e.g., load users and posts). If any promise rejects, Promise.all rejects. For 'settle all', use Promise.allSettled.",
+      "example": "<script>\nasync function load(){\n  const urls=[\n    'https://jsonplaceholder.typicode.com/todos/1',\n    'https://jsonplaceholder.typicode.com/todos/2'\n  ];\n  const data = await Promise.all(urls.map(u=>fetch(u).then(r=>r.json())));\n  const pre=document.createElement('pre');\npre.textContent=JSON.stringify(JSON.stringify(data,null,2), null, 2);\ndocument.body.appendChild(pre);\n}\nload();\n</script>",
+      "output": "Shows an array with two todo objects.",
+      "tips": [
+        "Use allSettled when you want partial success results."
+      ],
+      "diagram": ""
+    },
+    {
+      "id": "js-template-literals",
+      "courseId": "js",
+      "title": "Template Literals",
+      "concept": "Template literals use backticks to build strings with variables and multi-line text.",
+      "syntax": "`Hello ${name}`",
+      "explanation": "Template literals are cleaner than string concatenation and support multi-line strings. Use them for UI messages and HTML templates.",
+      "example": "<script>\nconst name='Asha';\nconst html = `<h2>Hello, ${name}</h2><p>Welcome!</p>`;\ndocument.body.textContent = html;\n</script>",
+      "output": "Renders a heading and paragraph with the name.",
+      "tips": [
+        "Be careful inserting user input into innerHTML\u2014sanitize to prevent XSS."
+      ],
+      "diagram": ""
+    },
+    {
+      "id": "js-destructuring",
+      "courseId": "js",
+      "title": "Destructuring (Arrays & Objects)",
+      "concept": "Destructuring extracts values from arrays/objects into variables.",
+      "syntax": "const [a,b] = arr;\nconst {x,y} = obj;",
+      "explanation": "Destructuring makes code shorter and clearer when working with structured data (arrays from APIs, objects for settings). You can set defaults and rename variables.",
+      "example": "<script>\nconst arr=[10,20];\nconst [a,b]=arr;\nconst user={name:'Ravi',age:21};\nconst {name}=user;\ndocument.body.textContent = `a=${a}, b=${b}, name=${name}`;\n</script>",
+      "output": "Shows extracted values.",
+      "tips": [
+        "Use defaults: const [a=0]=arr; const {role='Student'}=user;"
+      ],
+      "diagram": ""
+    },
+    {
+      "id": "js-optional-chaining",
+      "courseId": "js",
+      "title": "Optional Chaining (?.)",
+      "concept": "Optional chaining safely accesses nested properties without crashing.",
+      "syntax": "user?.profile?.email",
+      "explanation": "If a property is missing, optional chaining returns undefined instead of throwing an error. This is helpful when reading API data that may not include all fields.",
+      "example": "<script>\nconst user = { name:'Asha' };\nconst email = user?.profile?.email;\ndocument.body.textContent = 'Email: ' + (email ?? 'not available');\n</script>",
+      "output": "Shows: Email: not available",
+      "tips": [
+        "Combine with nullish coalescing (??) for defaults."
+      ],
+      "diagram": ""
+    },
+    {
+      "id": "js-nullish-coalescing",
+      "courseId": "js",
+      "title": "Nullish Coalescing (??)",
+      "concept": "?? provides a default value only when left side is null or undefined.",
+      "syntax": "const value = input ?? 'default';",
+      "explanation": "Unlike || which treats 0 and '' as false, ?? only treats null/undefined as missing. This is important for numbers and empty strings.",
+      "example": "<script>\nconst qty = 0;\nconst a = qty || 10;\nconst b = qty ?? 10;\ndocument.body.textContent = `qty=0<br>qty || 10 = ${a}<br>qty ?? 10 = ${b}`;\n</script>",
+      "output": "Shows that || gives 10 but ?? keeps 0.",
+      "tips": [
+        "Use ?? for safer defaults when 0/'' are valid values."
+      ],
+      "diagram": ""
+    },
+    {
+      "id": "js-classes",
+      "courseId": "js",
+      "title": "Classes",
+      "concept": "Classes are templates for creating objects with shared structure and methods.",
+      "syntax": "class Person {\n  constructor(name){ this.name=name; }\n  greet(){ return 'Hi ' + this.name; }\n}\nconst p = new Person('Asha');",
+      "explanation": "Classes make it easier to model entities and reuse behavior. Under the hood, JavaScript uses prototypes. Use classes when you need many similar objects or want to organize code.",
+      "example": "<script>\nclass Person{\n  constructor(name){this.name=name;}\n  greet(){return `Hi, ${this.name}`;}\n}\nconst p=new Person('Ravi');\ndocument.body.textContent = p.greet();\n</script>",
+      "output": "Shows: Hi, Ravi",
+      "tips": [
+        "For simple data objects, plain objects are fine.",
+        "Prefer composition over deep inheritance."
+      ],
+      "diagram": ""
+    },
+    {
+      "id": "js-this",
+      "courseId": "js",
+      "title": "this keyword",
+      "concept": "this refers to the object that is calling the function (depends on call-site).",
+      "syntax": "obj.method()\nfunction fn(){ console.log(this); }",
+      "explanation": "In methods, this usually points to the object. In regular functions, this can be window (non-strict) or undefined (strict). Arrow functions do not bind their own this.",
+      "example": "<script>\n'use strict';\nconst obj={name:'LearnWeb',show(){return this.name;}};\nconst show=obj.show;\ndocument.body.textContent = `obj.show() = ${obj.show()}<br>`;\ntry{ document.body.textContent += `show() = ${show()}`; }catch(e){ document.body.textContent += `show() error: ${e.message}`; }\n</script>",
+      "output": "Shows method call works; detached function call errors in strict mode.",
+      "tips": [
+        "When passing methods as callbacks, bind them: obj.show.bind(obj)."
+      ],
+      "diagram": ""
+    },
+    {
+      "id": "js-prototypes",
+      "courseId": "js",
+      "title": "Prototypes (Advanced)",
+      "concept": "JavaScript objects inherit from other objects via prototypes.",
+      "syntax": "Object.getPrototypeOf(obj)\nobj.__proto__  // legacy\nfunction F(){}\nF.prototype.method = ...",
+      "explanation": "Prototypes explain how methods like array.map exist. Arrays inherit from Array.prototype. Understanding prototypes helps with debugging and advanced patterns, but you can build many projects without deep prototype work.",
+      "example": "<script>\nconst arr=[1,2,3];\nconst proto = Object.getPrototypeOf(arr);\ndocument.body.textContent = 'Has map(): ' + (typeof proto.map === 'function');\n</script>",
+      "output": "Shows: Has map(): true",
+      "tips": [
+        "Use classes for readability; prototypes are the underlying mechanism."
+      ],
+      "diagram": ""
+    },
+    {
+      "id": "js-date",
+      "courseId": "js",
+      "title": "Date and Time",
+      "concept": "Date represents date/time and supports formatting and calculations.",
+      "syntax": "const now = new Date();\nnow.toLocaleString()",
+      "explanation": "Use Date for timestamps and simple time operations. For complex date manipulation, libraries can help, but basic websites often only need Date for current time and formatting.",
+      "example": "<script>\nconst now=new Date();\ndocument.body.textContent = `Now: ${now.toLocaleString()}<br>Timestamp: ${now.getTime()}`;\n</script>",
+      "output": "Shows current date/time and timestamp.",
+      "tips": [
+        "Use toLocaleDateString/toLocaleTimeString for user-friendly formats."
+      ],
+      "diagram": ""
+    },
+    {
+      "id": "js-form-validation",
+      "courseId": "js",
+      "title": "Form Validation (Basics)",
+      "concept": "You can validate forms using HTML attributes and JavaScript checks.",
+      "syntax": "input.required\ninput.value\nform.addEventListener('submit', ...)",
+      "explanation": "HTML gives built-in validation (required, min, max, pattern). JavaScript lets you add custom checks and show friendly messages. Always prevent submit if invalid.",
+      "example": "<form id=\"f\">\n  <input id=\"email\" type=\"email\" placeholder=\"Email\" required>\n  <button>Submit</button>\n</form>\n<p id=\"msg\"></p>\n<script>\nconst f=document.getElementById('f');\nconst email=document.getElementById('email');\nconst msg=document.getElementById('msg');\nf.addEventListener('submit',(e)=>{\n  e.preventDefault();\n  if(!email.checkValidity()){\n    msg.textContent='Please enter a valid email.';\n    return;\n  }\n  msg.textContent='Submitted: ' + email.value;\n});\n</script>",
+      "output": "Shows validation message or submitted email.",
+      "tips": [
+        "Use checkValidity/reportValidity for built-in browser validation UI."
+      ],
+      "diagram": ""
+    },
+    {
+      "id": "js-security-xss",
+      "courseId": "js",
+      "title": "Security Basics (XSS)",
+      "concept": "Never insert untrusted user input into innerHTML. It can cause XSS attacks.",
+      "syntax": "el.textContent = userInput  // safe\nel.innerHTML = userInput      // unsafe",
+      "explanation": "If you use createElement/appendChild with user input, attackers can inject scripts. Use textContent for plain text. If you must render HTML, sanitize it using trusted libraries.",
+      "example": "<input id=\"t\" placeholder=\"Type text\">\n<p id=\"safe\"></p>\n<script>\nconst t=document.getElementById('t');\nconst safe=document.getElementById('safe');\nt.addEventListener('input',()=>{\n  safe.textContent = t.value; // safe rendering\n});\n</script>",
+      "output": "Typed text appears safely as plain text.",
+      "tips": [
+        "Use textContent unless you fully control the HTML."
+      ],
+      "diagram": ""
+    },
+    {
+      "id": "js-ternary",
+      "courseId": "js",
+      "title": "Ternary Operator",
+      "concept": "The ternary operator is a short form of if/else that returns a value.",
+      "syntax": "const result = condition ? valueIfTrue : valueIfFalse;",
+      "explanation": "Use ternary for simple value selection. If logic is complex, use if/else for readability.",
+      "example": "<script>\nconst age=17;\nconst label = age >= 18 ? 'Adult' : 'Minor';\ndocument.body.textContent = label;\n</script>",
+      "output": "Shows: Minor",
+      "tips": [
+        "Keep ternaries short; avoid nesting ternaries."
+      ],
+      "diagram": ""
+    },
+    {
+      "id": "js-switch",
+      "courseId": "js",
+      "title": "switch Statement",
+      "concept": "switch selects code blocks based on matching cases.",
+      "syntax": "switch(value){\n  case 'a':\n    break;\n  default:\n}",
+      "explanation": "switch is good when one value matches many exact cases. Always use break to prevent fall-through (unless you want shared logic).",
+      "example": "<script>\nconst role='admin';\nlet msg='';\nswitch(role){\n  case 'admin': msg='All access'; break;\n  case 'user': msg='Limited'; break;\n  default: msg='Guest';\n}\ndocument.body.textContent=msg;\n</script>",
+      "output": "Shows: All access",
+      "tips": [],
+      "diagram": ""
+    },
+    {
+      "id": "js-equality",
+      "courseId": "js",
+      "title": "== vs === (Equality)",
+      "concept": "== does type coercion; === is strict and recommended.",
+      "syntax": "a == b   // loose\na === b  // strict",
+      "explanation": "Use strict equality to avoid surprising conversions. Example: '0' == 0 is true, but '0' === 0 is false.",
+      "example": "<script>\nconst a=('0'==0);\nconst b=('0'===0);\ndocument.body.textContent = `'0' == 0 \u2192 ${a}<br>'0' === 0 \u2192 ${b}`;\n</script>",
+      "output": "Shows true for == and false for ===",
+      "tips": [
+        "Use === in real code."
+      ],
+      "diagram": ""
+    },
+    {
+      "id": "js-closures",
+      "courseId": "js",
+      "title": "Closures (Advanced)",
+      "concept": "A closure is when a function remembers variables from its outer scope.",
+      "syntax": "function outer(){\n  let x=0;\n  return function inner(){ x++; return x; }\n}",
+      "explanation": "Closures enable private state and function factories. Common uses: counters, once-only functions, and callbacks that need saved data.",
+      "example": "<script>\nfunction makeCounter(){\n  let c=0;\n  return ()=> ++c;\n}\nconst counter=makeCounter();\ndocument.body.textContent = counter() + ', ' + counter() + ', ' + counter();\n</script>",
+      "output": "Shows: 1, 2, 3",
+      "tips": [],
+      "diagram": ""
+    },
+    {
+      "id": "js-callbacks",
+      "courseId": "js",
+      "title": "Callbacks",
+      "concept": "A callback is a function passed into another function to be run later.",
+      "syntax": "doWork((result)=>{ ... });",
+      "explanation": "Callbacks are used for events, timers, and async code. Promises/async-await often replace callback-heavy code, but callbacks are still essential for event listeners.",
+      "example": "<script>\nfunction compute(a,b,cb){\n  cb(a+b);\n}\ncompute(2,3,(sum)=>{\n  document.body.textContent = 'Sum: ' + sum;\n});\n</script>",
+      "output": "Shows: Sum: 5",
+      "tips": [],
+      "diagram": ""
+    },
+    {
+      "id": "js-reduce",
+      "courseId": "js",
+      "title": "Array reduce()",
+      "concept": "reduce combines array items into a single value (sum, total, grouped object).",
+      "syntax": "arr.reduce((acc, item)=>newAcc, initialValue)",
+      "explanation": "reduce is powerful: totals, averages, building lookup objects, flattening arrays. Always provide an initial value for safety.",
+      "example": "<script>\nconst cart=[{name:'Pen',price:10},{name:'Book',price:40}];\nconst total=cart.reduce((sum,item)=>sum+item.price,0);\ndocument.body.textContent='Total: '+total;\n</script>",
+      "output": "Shows: Total: 50",
+      "tips": [
+        "Start with 0 or {} as initial value depending on output type."
+      ],
+      "diagram": ""
+    },
+    {
+      "id": "js-sort",
+      "courseId": "js",
+      "title": "Sorting arrays",
+      "concept": "sort() orders array items. For numbers/objects, provide a compare function.",
+      "syntax": "arr.sort((a,b)=>a-b)",
+      "explanation": "By default sort converts items to strings. For numbers, use (a,b)=>a-b. For objects, compare a.property.",
+      "example": "<script>\nconst nums=[10,2,30];\nnums.sort((a,b)=>a-b);\ndocument.body.textContent = nums.join(', ');\n</script>",
+      "output": "Shows: 2, 10, 30",
+      "tips": [],
+      "diagram": ""
+    },
+    {
+      "id": "js-object-keys",
+      "courseId": "js",
+      "title": "Object.keys / values / entries",
+      "concept": "These methods convert object properties into arrays for iteration.",
+      "syntax": "Object.keys(obj)\nObject.values(obj)\nObject.entries(obj)",
+      "explanation": "Use keys/values/entries to loop through objects using for...of and array methods.",
+      "example": "<script>\nconst user={name:'Asha',age:18};\nconst entries=Object.entries(user).map(([k,v])=>k+': '+v);\ndocument.body.textContent = entries.join('<br>');\n</script>",
+      "output": "Shows name and age lines.",
+      "tips": [],
+      "diagram": ""
+    },
+    {
+      "id": "js-dom-classlist",
+      "courseId": "js",
+      "title": "classList (add/remove/toggle)",
+      "concept": "classList manages CSS classes on elements easily.",
+      "syntax": "el.classList.add('x')\nel.classList.remove('x')\nel.classList.toggle('x')",
+      "explanation": "Use classList to change styles based on state (active, open, selected). This is cleaner than setting style properties inline.",
+      "example": "<button id=\"b\">Toggle</button>\n<div id=\"box\">Box</div>\n<style>\n#box{padding:12px;border:1px solid rgba(0,0,0,.12)}\n.active{background:rgba(30,107,214,.10);border-color:rgba(30,107,214,.55)}\n</style>\n<script>\nconst b=document.getElementById('b');\nconst box=document.getElementById('box');\nb.onclick=()=>box.classList.toggle('active');\n</script>",
+      "output": "Clicking toggles highlighted box.",
+      "tips": [],
+      "diagram": ""
+    },
+    {
+      "id": "js-dom-styles",
+      "courseId": "js",
+      "title": "Inline styles with JS",
+      "concept": "You can read/write styles using element.style for small dynamic changes.",
+      "syntax": "el.style.property = 'value';\ngetComputedStyle(el).property",
+      "explanation": "Use element.style for quick dynamic updates. For larger styling changes, prefer toggling classes. getComputedStyle reads final computed styles.",
+      "example": "<div id=\"box\">Move me</div>\n<script>\nconst box=document.getElementById('box');\nbox.style.padding='12px';\nbox.style.border='1px solid rgba(0,0,0,.12)';\nbox.style.marginTop='10px';\n</script>",
+      "output": "Box has padding, border, and margin top.",
+      "tips": [],
+      "diagram": ""
+    },
+    {
+      "id": "js-try-catch-async",
+      "courseId": "js",
+      "title": "try/catch with async/await",
+      "concept": "Use try/catch to handle async errors in await code.",
+      "syntax": "try { const r = await fetch(url); } catch(e) { ... }",
+      "explanation": "Network requests can fail. try/catch makes error handling clean. Also check response.ok for HTTP errors even if fetch resolves.",
+      "example": "<script>\nasync function load(){\n  try{\n    const r = await fetch('https://jsonplaceholder.typicode.com/invalid-url');\n    if(!r.ok) throw new Error('HTTP '+r.status);\n    const d = await r.json();\n    document.body.textContent = d;\n  }catch(e){\n    document.body.textContent = 'Request failed: ' + e.message;\n  }\n}\nload();\n</script>",
+      "output": "Shows: Request failed: HTTP 404 (or similar).",
+      "tips": [],
+      "diagram": ""
+    },
+    {
+      "id": "js-location",
+      "courseId": "js",
+      "title": "Location and URL",
+      "concept": "location gives information about the current page URL and allows navigation.",
+      "syntax": "location.href\nnew URL(location.href)\nurl.searchParams.get('q')",
+      "explanation": "Use URL and URLSearchParams to read query strings (like ?course=js&id=...). This is how the tutorial pages know which lesson to show.",
+      "example": "<script>\nconst url=new URL(location.href);\ndocument.body.textContent = `<pre>Path: ${url.pathname}\\nQuery: ${url.search}</pre>`;\n</script>",
+      "output": "Shows current path and query string.",
+      "tips": [],
+      "diagram": ""
+    },
+    {
+      "id": "js-dom-ready",
+      "courseId": "js",
+      "title": "DOMContentLoaded",
+      "concept": "DOMContentLoaded runs when HTML is parsed, before images may finish loading.",
+      "syntax": "window.addEventListener('DOMContentLoaded', () => { ... });",
+      "explanation": "Use DOMContentLoaded to safely query elements before running logic. In modern apps, modules and defer scripts also ensure DOM readiness.",
+      "example": "<script>\nwindow.addEventListener('DOMContentLoaded', ()=>{\n  document.body.insertAdjacentHTML('beforeend','<p>DOM ready</p>');\n});\n</script>",
+      "output": "Adds a \u201cDOM ready\u201d paragraph.",
+      "tips": [],
+      "diagram": ""
+    },
+    {
+      "id": "js-event-loop",
+      "courseId": "js",
+      "title": "Event Loop (Advanced)",
+      "concept": "The event loop manages how JavaScript runs synchronous code and schedules async callbacks.",
+      "syntax": "Call stack\nWeb APIs\nTask queue / Microtask queue\nPromise.then (microtask)\nsetTimeout (task)",
+      "explanation": "JS runs one task at a time. Promises schedule microtasks which usually run before setTimeout tasks. Understanding event loop helps debug timing issues.",
+      "example": "<script>\nlet out='';\nout += 'A\\n';\nPromise.resolve().then(()=>{ out += 'B (promise)\\n'; render(); });\nsetTimeout(()=>{ out += 'C (timeout)\\n'; render(); },0);\nout += 'D\\n';\nfunction render(){ const pre=document.createElement('pre');\npre.textContent=JSON.stringify(out, null, 2);\ndocument.body.appendChild(pre); }\nrender();\n</script>",
+      "output": "Output order is typically A, D, B (promise), C (timeout).",
+      "tips": [
+        "Microtasks (promises) run before tasks (timeouts)."
+      ],
+      "diagram": ""
+    },
+    {
+      "id": "js-render-list",
+      "courseId": "js",
+      "title": "Render API Data to the DOM",
+      "concept": "A common real-world task is fetching JSON and rendering it as HTML.",
+      "syntax": "const data = await fetch(url).then(r=>r.json());\ncontainer.innerHTML = ...",
+      "explanation": "After fetching, map the data into HTML strings and set createElement/appendChild. For security, use textContent when inserting user input. For lists, build a string and assign once to reduce DOM work.",
+      "example": "<div id=\"root\">Loading...</div>\n<script>\nasync function run(){\n  const r=await fetch('https://jsonplaceholder.typicode.com/users');\n  const users=await r.json();\n  const html = `<ul>` + users.slice(0,5).map(u=>`<li>${u.name}</li>`).join('') + `</ul>`;\n  document.getElementById('root').textContent = html;\n}\nrun();\n</script>",
+      "output": "Shows a list of 5 user names.",
+      "tips": [],
+      "diagram": ""
+    },
+    {
+      "id": "js-fetch-post",
+      "courseId": "js",
+      "title": "POST Request (Basics)",
+      "concept": "POST sends data to a server. Many real apps use POST for forms and APIs.",
+      "syntax": "fetch(url, {\n  method: 'POST',\n  headers: {'Content-Type':'application/json'},\n  body: JSON.stringify(data)\n})",
+      "explanation": "Use POST when creating data (signup, submit form). You send a JSON body and read JSON response. Some demo APIs accept POST for testing.",
+      "example": "<script>\nasync function send(){\n  const r=await fetch('https://jsonplaceholder.typicode.com/posts',{\n    method:'POST',\n    headers:{'Content-Type':'application/json'},\n    body: JSON.stringify({title:'Hello', body:'Post body', userId:1})\n  });\n  const d=await r.json();\n  const pre=document.createElement('pre');\npre.textContent=JSON.stringify(JSON.stringify(d,null,2), null, 2);\ndocument.body.appendChild(pre);\n}\nsend();\n</script>",
+      "output": "Shows the created post response JSON.",
+      "tips": [],
+      "diagram": ""
+    },
+    {
+      "id": "js-theme-toggle",
+      "courseId": "js",
+      "title": "Mini Project: Theme Toggle (using Storage)",
+      "concept": "This example shows a real UI feature: saving a theme preference using localStorage.",
+      "syntax": "localStorage.setItem('theme', value)\nlocalStorage.getItem('theme')",
+      "explanation": "We apply a class to the body and store the preference. On page load we read the saved value and restore it. This pattern is used in real websites.",
+      "example": "<button id=\"toggle\">Toggle Theme</button>\n<p>Reload the page to see persistence.</p>\n<style>\n.dark{background:#111827;color:white}\n.dark button{color:white;border-color:rgba(255,255,255,.25)}\n</style>\n<script>\nfunction apply(t){\n  document.body.classList.toggle('dark', t==='dark');\n}\napply(localStorage.getItem('theme')||'light');\n\ndocument.getElementById('toggle').onclick=()=>{\n  const next = document.body.classList.contains('dark') ? 'light' : 'dark';\n  localStorage.setItem('theme', next);\n  apply(next);\n};\n</script>",
+      "output": "Theme toggles and remains after reload.",
+      "tips": [],
+      "diagram": ""
+    },
+    {
+      "id": "html-document-structure",
+      "courseId": "html",
+      "title": "HTML Document Structure",
+      "concept": "An HTML document has a doctype, root <html>, <head> for metadata, and <body> for visible content.",
+      "syntax": "<!doctype html>\n<html lang=\"en\">\n  <head>...</head>\n  <body>...</body>\n</html>",
+      "explanation": "The doctype tells the browser to use modern standards mode. The <html> element wraps the whole document and should include a language (lang) for accessibility and SEO.\n\nThe <head> contains metadata (not displayed): title, charset, viewport, description, icons, CSS links.\n\nThe <body> contains visible content: headings, text, images, forms, navigation, etc.",
+      "diagram": "",
+      "example": "<!doctype html>\n<html lang=\"en\">\n<head>\n  <meta charset=\"utf-8\">\n  <meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">\n  <title>Structure</title>\n</head>\n<body>\n  <header><h1>Site Title</h1></header>\n  <main><p>Content</p></main>\n</body>\n</html>",
+      "output": "Header appears at top; main content shows a paragraph.",
+      "tips": [
+        "Use one <main> per page.",
+        "Keep head clean; load CSS with <link>."
+      ]
+    },
+    {
+      "id": "html-elements-tags",
+      "courseId": "html",
+      "title": "Elements and Tags",
+      "concept": "Elements are the building blocks of HTML. Tags mark the start and end of elements.",
+      "syntax": "<p>Text</p>\n<img src=\"...\" alt=\"...\">",
+      "explanation": "Most elements have an opening tag and a closing tag: <p> ... </p>. Some are void elements (no closing tag) like <img>, <br>, <input>.\n\nElements can contain:\n- Text nodes (plain text)\n- Child elements (nested tags)\n- Attributes (extra information like class, id, src)",
+      "diagram": "",
+      "example": "<div>\n  <h2>Title</h2>\n  <p>Paragraph inside a div.</p>\n</div>",
+      "output": "Shows a title and paragraph grouped together.",
+      "tips": [
+        "Indent nested HTML for readability.",
+        "Close your tags properly to avoid layout issues."
+      ]
+    },
+    {
+      "id": "html-form-validation",
+      "courseId": "html",
+      "title": "Form Validation (HTML)",
+      "concept": "HTML provides built-in validation attributes that improve user experience.",
+      "syntax": "required\nmin / max\nminlength / maxlength\npattern\nstep",
+      "explanation": "Validation attributes:\n- required: must be filled\n- minlength/maxlength: string length limits\n- min/max/step: numeric limits\n- pattern: regex pattern for custom formats\n\nBrowsers show built-in messages. For full control, pair with JavaScript validation.",
+      "diagram": "",
+      "example": "<form>\n  <label>Username <input minlength=\"3\" required></label><br>\n  <label>PIN <input pattern=\"\\d{4}\" required placeholder=\"4 digits\"></label><br>\n  <button>Submit</button>\n</form>",
+      "output": "Submitting invalid input shows browser validation messages.",
+      "tips": []
+    },
+    {
+      "id": "html-meta-seo",
+      "courseId": "html",
+      "title": "Meta Tags for SEO",
+      "concept": "Meta tags give search engines and social media useful information about your page.",
+      "syntax": "<meta name=\"description\" content=\"...\">\n<meta property=\"og:title\" content=\"...\">",
+      "explanation": "Important meta tags:\n- description: short summary shown in search results\n- robots: indexing behavior (advanced)\n- Open Graph (og:*) for social previews\n- favicon links for browser tabs\n\nSEO starts with good semantic HTML and helpful metadata.",
+      "diagram": "",
+      "example": "<head>\n  <title>Learn HTML</title>\n  <meta name=\"description\" content=\"Learn HTML from scratch with examples.\">\n</head>",
+      "output": "Search engines can use description as a snippet.",
+      "tips": []
+    },
+    {
+      "id": "css-display",
+      "courseId": "css",
+      "title": "Display (block, inline, inline-block, none)",
+      "concept": "display controls how an element behaves in layout.",
+      "syntax": "display: block | inline | inline-block | flex | grid | none;",
+      "explanation": "Common display values:\n- block: starts on a new line, can set width/height\n- inline: flows in text, width/height usually ignored\n- inline-block: inline flow + supports width/height\n- none: removes from layout\n- flex/grid: modern layout systems",
+      "diagram": "",
+      "example": "<span class=\"tag\">Tag</span>\n<span class=\"tag\">Tag</span>\n<style>\n.tag{display:inline-block;padding:6px 10px;border:1px solid rgba(0,0,0,.12);border-radius:999px;margin:4px}\n</style>",
+      "output": "Tags appear as pill-shaped inline blocks.",
+      "tips": []
+    },
+    {
+      "id": "css-transitions",
+      "courseId": "css",
+      "title": "Transitions",
+      "concept": "Transitions animate changes smoothly when a property changes (like hover).",
+      "syntax": "transition: property duration easing;",
+      "explanation": "Transitions are ideal for subtle UI feedback:\n- hover highlights\n- button press feel\n- focus rings\n\nAvoid animating layout properties when possible. Prefer opacity and transform for smooth performance.",
+      "diagram": "",
+      "example": "<button class=\"b\">Hover me</button>\n<style>\n.b{padding:10px 14px;border-radius:999px;border:1px solid rgba(0,0,0,.18);background:#fff;transition:transform .15s ease, background .15s ease}\n.b:hover{transform:translateY(-2px);background:rgba(30,107,214,.10)}\n</style>",
+      "output": "Hover lifts the button slightly and changes background.",
+      "tips": []
+    },
+    {
+      "id": "js-dom-what-is-dom",
+      "courseId": "js",
+      "title": "DOM: What it is (from scratch)",
+      "concept": "The DOM (Document Object Model) is the browser\u2019s in-memory tree representation of your HTML page.",
+      "syntax": "document\nnode\nelement\nparent/child/sibling",
+      "explanation": "This lesson is written for beginners. Read slowly, try the example, then change values and run again.\n\nWhen the browser loads HTML, it parses the text and builds a tree of nodes. Each HTML element becomes an Element node in the DOM tree. Text inside tags becomes a Text node.\n\nWhy DOM matters:\n- JavaScript does not \u201cedit HTML text\u201d directly. It edits the DOM.\n- When you change the DOM, the browser updates the screen (rendering).\n- Understanding the DOM helps you build real UI: menus, forms, to-do apps, dashboards.\n\nKey words:\n- Document: the whole page\n- Node: any item in the tree (element, text, comment)\n- Element: a node that represents an HTML tag\n- Relationship: parent/child/sibling connections",
+      "diagram": "",
+      "example": "<div id=\"app\">\n  <h2>Title</h2>\n  <p>Hello</p>\n</div>\n<script>\nconst app = document.getElementById('app');\nconst info = document.createElement('pre');\ninfo.textContent = 'Children count: ' + app.children.length;\ndocument.body.appendChild(info);\n</script>",
+      "output": "Displays children count for #app.",
+      "tips": [
+        "DOM is built after HTML is parsed.",
+        "DOM is a tree\u2014think in parent/child relationships."
+      ]
+    },
+    {
+      "id": "js-dom-nodes",
+      "courseId": "js",
+      "title": "DOM Nodes (Element vs Text vs Comment)",
+      "concept": "The DOM contains different node types. Elements are tags; Text nodes hold text; Comments hold comments.",
+      "syntax": "node.nodeType\nNode.ELEMENT_NODE\nNode.TEXT_NODE",
+      "explanation": "This lesson is written for beginners. Read slowly, try the example, then change values and run again.\n\nIn real debugging, you\u2019ll see nodes that are not elements:\n- Whitespace/newlines between tags can become Text nodes.\n- Comments become Comment nodes.\n\nUseful properties:\n- nodeType: tells what kind of node it is\n- nodeName/tagName: element name\n- textContent: text inside a node\n\nWhy this matters:\nWhen you traverse DOM (children/childNodes), you may get text nodes. Use children (elements only) when you only want tags.",
+      "diagram": "",
+      "example": "<div id=\"box\">\n  Hello <span>World</span>\n</div>\n<script>\nconst box = document.getElementById('box');\nconst pre = document.createElement('pre');\npre.textContent = 'childNodes: ' + box.childNodes.length + '\\nchildren: ' + box.children.length;\ndocument.body.appendChild(pre);\n</script>",
+      "output": "Shows different counts for childNodes vs children.",
+      "tips": [
+        "Use .children for element-only traversal.",
+        "Use .childNodes when you also need text nodes."
+      ]
+    },
+    {
+      "id": "js-dom-select",
+      "courseId": "js",
+      "title": "Selecting Elements (All methods)",
+      "concept": "Selecting elements means finding nodes in the DOM so you can read or update them.",
+      "syntax": "document.getElementById('id')\ndocument.getElementsByClassName('c')\ndocument.getElementsByTagName('p')\ndocument.querySelector('css')\ndocument.querySelectorAll('css')",
+      "explanation": "This lesson is written for beginners. Read slowly, try the example, then change values and run again.\n\nSelection methods:\n1) getElementById: fastest and simplest for unique elements\n2) getElementsByClassName / getElementsByTagName: return live HTMLCollections\n3) querySelector / querySelectorAll: use CSS selectors (very flexible)\n\nImportant differences:\n- querySelector returns the first match\n- querySelectorAll returns a NodeList (not live)\n- HTMLCollection is live (updates automatically when DOM changes)\n\nBest practice for real apps:\n- Use IDs for unique elements\n- Use querySelectorAll for groups\n- Keep selectors simple and stable",
+      "diagram": "",
+      "example": "<ul>\n  <li class=\"item\">A</li>\n  <li class=\"item\">B</li>\n</ul>\n<script>\nconst items = document.querySelectorAll('.item');\nconst pre = document.createElement('pre');\npre.textContent = 'Items: ' + items.length;\ndocument.body.appendChild(pre);\n</script>",
+      "output": "Displays: Items: 2",
+      "tips": []
+    },
+    {
+      "id": "js-dom-text",
+      "courseId": "js",
+      "title": "Updating Text safely (textContent / innerText)",
+      "concept": "Use textContent to set text safely without injecting HTML.",
+      "syntax": "el.textContent = 'text'\nel.innerText = 'text'  // layout-aware",
+      "explanation": "This lesson is written for beginners. Read slowly, try the example, then change values and run again.\n\ntextContent vs innerText:\n- textContent: fast, returns all text including hidden elements\n- innerText: depends on CSS layout and ignores hidden text\n\nFor real websites:\n- Use textContent for output and user-generated text (safe, fast)\n- Avoid inserting untrusted strings into HTML.\n\nIf you need to build complex HTML, create elements with createElement and appendChild (next lesson).",
+      "diagram": "",
+      "example": "<p id=\"msg\"></p>\n<script>\nconst msg = document.getElementById('msg');\nmsg.textContent = 'Hello! This is safe text.';\n</script>",
+      "output": "Paragraph shows the message.",
+      "tips": []
+    },
+    {
+      "id": "js-dom-create-elements",
+      "courseId": "js",
+      "title": "Creating elements (createElement, append, remove)",
+      "concept": "Real UI is built by creating elements, setting text, and appending them to containers.",
+      "syntax": "const el = document.createElement('tag')\nel.textContent = '...'\nparent.appendChild(el)\nel.remove()",
+      "explanation": "This lesson is written for beginners. Read slowly, try the example, then change values and run again.\n\nCreating DOM elements is the safest alternative to building HTML strings. It prevents injection problems and gives more control.\n\nReal pattern:\n1) Create element\n2) Set text/attributes\n3) Append to container\n\nRemove elements with remove() or parent.removeChild(child).",
+      "diagram": "",
+      "example": "<div id=\"list\"></div>\n<button id=\"add\">Add item</button>\n<script>\nconst list=document.getElementById('list');\nconst add=document.getElementById('add');\nlet i=1;\nadd.addEventListener('click',()=>{\n  const item=document.createElement('div');\n  item.textContent='Item ' + (i++);\n  item.style.padding='6px';\n  item.style.border='1px solid rgba(0,0,0,.12)';\n  item.style.borderRadius='10px';\n  item.style.marginTop='6px';\n  list.appendChild(item);\n});\n</script>",
+      "output": "Clicking adds styled items to the container.",
+      "tips": []
+    },
+    {
+      "id": "js-dom-traversal",
+      "courseId": "js",
+      "title": "DOM Traversal (parents, children, siblings)",
+      "concept": "Traversal means moving through the DOM tree from one node to another.",
+      "syntax": "el.parentElement\nel.children\nel.firstElementChild\nel.nextElementSibling\nel.closest(selector)",
+      "explanation": "This lesson is written for beginners. Read slowly, try the example, then change values and run again.\n\nCommon traversal:\n- parentElement: go up\n- children: element children\n- firstElementChild/lastElementChild: first/last child\n- nextElementSibling/previousElementSibling: move sideways\n- closest(selector): find nearest ancestor matching a selector (very useful)\n\nThis is essential for event delegation (click a button inside a card \u2192 find the card).",
+      "diagram": "",
+      "example": "<div class=\"card\">\n  <p>Item</p>\n  <button class=\"btn\">Delete</button>\n</div>\n<script>\nconst btn=document.querySelector('.btn');\nbtn.addEventListener('click',()=>{\n  const card = btn.closest('.card');\n  card.style.opacity='0.4';\n});\n</script>",
+      "output": "Clicking makes the card look faded.",
+      "tips": []
+    },
+    {
+      "id": "js-dom-performance",
+      "courseId": "js",
+      "title": "DOM Performance (Reflow/Repaint Basics)",
+      "concept": "DOM updates can be expensive. Too many changes cause slow pages.",
+      "syntax": "Batch updates\nUse DocumentFragment\nAvoid layout thrashing",
+      "explanation": "This lesson is written for beginners. Read slowly, try the example, then change values and run again.\n\nWhen you change layout-affecting styles (width, height, top, left), the browser may recalculate layout (reflow). Then it repaints pixels (repaint).\n\nPerformance tips:\n- Update DOM in batches (build elements first, append once)\n- Prefer class changes over many inline style updates\n- Avoid reading layout (offsetWidth) repeatedly during writes (layout thrashing)\n- Use requestAnimationFrame for animations",
+      "diagram": "",
+      "example": "<div id=\"root\"></div>\n<script>\nconst root=document.getElementById('root');\nconst frag=document.createDocumentFragment();\nfor(let i=1;i<=100;i++){\n  const d=document.createElement('div');\n  d.textContent='Row '+i;\n  frag.appendChild(d);\n}\nroot.appendChild(frag);\n</script>",
+      "output": "Renders 100 rows efficiently using a fragment.",
+      "tips": []
+    },
+    {
+      "id": "html-head",
+      "courseId": "html",
+      "title": "The <head> element (Deep)",
+      "concept": "The <head> contains metadata: information about the page used by the browser, search engines, and social platforms.",
+      "syntax": "<head>\n  <meta charset=\"utf-8\">\n  <meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">\n  <title>Page Title</title>\n  <link rel=\"stylesheet\" href=\"style.css\">\n</head>",
+      "explanation": "The <head> is not visible content. It is where you place:\n\n1) Character encoding\n- <meta charset=\"utf-8\"> ensures text renders correctly.\n\n2) Responsive viewport\n- <meta name=\"viewport\" ...> makes layouts work on phones.\n\n3) Title and description\n- <title> appears on the browser tab.\n- <meta name=\"description\"> can appear in search results.\n\n4) CSS/Icons\n- <link rel=\"stylesheet\"> loads styles.\n- favicon links set the tab icon.\n\n5) Social preview metadata (Open Graph)\n- og:title, og:description, og:image\n\nReal website tip: keep head small and correct\u2014bad head metadata causes SEO and mobile issues.",
+      "diagram": "",
+      "example": "<!doctype html>\n<html lang=\"en\">\n<head>\n  <meta charset=\"utf-8\">\n  <meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">\n  <title>LearnWeb</title>\n  <meta name=\"description\" content=\"Learn HTML, CSS and JavaScript from scratch\">\n</head>\n<body>\n  <h1>Head Demo</h1>\n</body>\n</html>",
+      "output": "Page shows \u201cHead Demo\u201d. Title appears as \u201cLearnWeb\u201d on the browser tab.",
+      "tips": [
+        "Always include charset + viewport.",
+        "Write a real description (150\u2013160 chars) for SEO."
+      ]
+    },
+    {
+      "id": "html-favicon",
+      "courseId": "html",
+      "title": "Favicons and App Icons",
+      "concept": "Favicons are small icons used in browser tabs, bookmarks, and mobile home screens.",
+      "syntax": "<link rel=\"icon\" href=\"/favicon.ico\">\n<link rel=\"apple-touch-icon\" href=\"/apple-touch-icon.png\">",
+      "explanation": "A favicon improves brand recognition. Common options:\n- favicon.ico (classic)\n- PNG icons for modern browsers\n- Apple touch icon for iOS\n- manifest.json for PWA icons (advanced)\n\nBrowsers may cache icons aggressively. If you update favicon, rename the file or add cache-busting query.",
+      "diagram": "",
+      "example": "<head>\n  <link rel=\"icon\" href=\"favicon.ico\">\n</head>",
+      "output": "Browser shows the favicon in the tab if the file exists.",
+      "tips": [
+        "Use a square icon (at least 512\u00d7512) when preparing app icons."
+      ]
+    },
+    {
+      "id": "html-semantic-layout",
+      "courseId": "html",
+      "title": "Semantic Page Layout (Real template)",
+      "concept": "A real page layout uses semantic sections: header, nav, main, aside, footer.",
+      "syntax": "<header>...</header>\n<nav>...</nav>\n<main>...</main>\n<aside>...</aside>\n<footer>...</footer>",
+      "explanation": "A semantic layout helps:\n- Accessibility: screen readers understand landmarks\n- SEO: structure is clearer\n- Maintenance: code is easier to read\n\nLandmark roles:\n- <header> page or section header\n- <nav> major navigation links\n- <main> main content (one per page)\n- <aside> secondary content (related links)\n- <footer> page footer",
+      "diagram": "",
+      "example": "<header><h1>My Site</h1></header>\n<nav>\n  <a href=\"#\">Home</a> |\n  <a href=\"#\">Docs</a>\n</nav>\n<main>\n  <article>\n    <h2>Article Title</h2>\n    <p>Main content goes here.</p>\n  </article>\n</main>\n<aside>\n  <h3>Related</h3>\n  <ul><li><a href=\"#\">Link</a></li></ul>\n</aside>\n<footer>\u00a9 2026</footer>",
+      "output": "Shows a full semantic layout with main article and a related aside.",
+      "tips": []
+    },
+    {
+      "id": "html-text-formatting",
+      "courseId": "html",
+      "title": "Text Formatting (strong/em/code/pre/blockquote)",
+      "concept": "HTML formatting tags add meaning (semantics) and display style for text.",
+      "syntax": "<strong>important</strong>\n<em>emphasis</em>\n<code>inline code</code>\n<pre>code block</pre>\n<blockquote>quote</blockquote>",
+      "explanation": "Use semantic tags:\n- <strong>: important (screen readers emphasize it)\n- <em>: emphasis\n- <code>: inline code\n- <pre>: preformatted blocks (good for code samples)\n- <blockquote>: quoted section\n\nAvoid using <b> and <i> for meaning. In modern HTML, use CSS for styling and semantic tags for meaning.",
+      "diagram": "",
+      "example": "<p><strong>Warning:</strong> Save your work.</p>\n<p>Use <code>let</code> to declare variables.</p>\n<pre>function hello(){\n  return 'Hi';\n}</pre>\n<blockquote>\u201cPractice makes progress.\u201d</blockquote>",
+      "output": "Shows formatted text, inline code, a code block, and a block quote.",
+      "tips": []
+    },
+    {
+      "id": "html-audio-video",
+      "courseId": "html",
+      "title": "Audio and Video",
+      "concept": "HTML can embed audio/video with native controls using <audio> and <video>.",
+      "syntax": "<audio controls src=\"song.mp3\"></audio>\n<video controls width=\"640\" src=\"movie.mp4\"></video>",
+      "explanation": "Use:\n- controls to show play/pause UI\n- autoplay (use carefully; often blocked)\n- muted (often required for autoplay)\n- loop, preload\n\nProvide multiple <source> formats for better compatibility. For accessibility, add captions for video when possible.",
+      "diagram": "",
+      "example": "<video controls width=\"320\">\n  <source src=\"sample.mp4\" type=\"video/mp4\">\n  Your browser does not support video.\n</video>",
+      "output": "Shows a video player if the video file exists.",
+      "tips": []
+    },
+    {
+      "id": "html-responsive-images",
+      "courseId": "html",
+      "title": "Responsive Images (srcset, sizes)",
+      "concept": "Responsive images load different files depending on screen size for performance.",
+      "syntax": "<img src=\"small.jpg\" srcset=\"small.jpg 480w, large.jpg 1200w\" sizes=\"(max-width:600px) 480px, 1200px\" alt=\"...\">",
+      "explanation": "On mobile you want smaller images; on desktop larger. srcset provides multiple versions. sizes tells the browser how much space the image will take, so it chooses the best file.\n\nThis improves:\n- Faster loading\n- Less data usage\n- Better performance (Core Web Vitals)",
+      "diagram": "",
+      "example": "<img\n  src=\"https://via.placeholder.com/480x240\"\n  srcset=\"https://via.placeholder.com/480x240 480w, https://via.placeholder.com/1200x600 1200w\"\n  sizes=\"(max-width:600px) 480px, 1200px\"\n  alt=\"Responsive placeholder\">",
+      "output": "Loads the best-size placeholder image depending on viewport width.",
+      "tips": []
+    },
+    {
+      "id": "html-form-elements",
+      "courseId": "html",
+      "title": "Form Elements (input/textarea/select/button)",
+      "concept": "Forms use different controls: input, textarea, select, button, fieldset, legend.",
+      "syntax": "<input>\n<textarea></textarea>\n<select><option>..</option></select>\n<button type=\"submit\">Submit</button>\n<fieldset><legend>Group</legend>...</fieldset>",
+      "explanation": "Form controls:\n- <input> for single-line inputs (many types)\n- <textarea> for multi-line text\n- <select> for dropdown lists\n- <button> for actions\n- <fieldset>/<legend> group related fields (helps accessibility)\n\nAlways pair inputs with <label>. Use name attributes to send values to the server.",
+      "diagram": "",
+      "example": "<form>\n  <fieldset>\n    <legend>Contact</legend>\n    <label>Name <input name=\"name\" required></label><br>\n    <label>Message<br><textarea name=\"msg\" rows=\"3\"></textarea></label><br>\n    <label>Topic\n      <select name=\"topic\">\n        <option>Support</option>\n        <option>Sales</option>\n      </select>\n    </label><br>\n    <button type=\"submit\">Send</button>\n  </fieldset>\n</form>",
+      "output": "Shows a grouped form with inputs, textarea, dropdown, and submit button.",
+      "tips": []
+    },
+    {
+      "id": "html-input-advanced",
+      "courseId": "html",
+      "title": "Advanced Inputs (radio/checkbox/file/range/date)",
+      "concept": "Different input types create specialized UI and validation in the browser.",
+      "syntax": "<input type=\"checkbox\">\n<input type=\"radio\">\n<input type=\"file\">\n<input type=\"range\">\n<input type=\"date\">",
+      "explanation": "Advanced inputs:\n- checkbox: true/false\n- radio: choose one option in a group (same name)\n- file: upload files\n- range: slider for numeric range\n- date/time: date pickers (browser dependent)\n\nUse labels and group radios with fieldset/legend for accessibility.",
+      "diagram": "",
+      "example": "<form>\n  <fieldset>\n    <legend>Preferences</legend>\n    <label><input type=\"checkbox\" name=\"news\"> Receive news</label><br>\n    <label><input type=\"radio\" name=\"plan\" value=\"basic\" checked> Basic</label>\n    <label><input type=\"radio\" name=\"plan\" value=\"pro\"> Pro</label><br>\n    <label>Volume <input type=\"range\" min=\"0\" max=\"10\" value=\"5\"></label><br>\n    <label>Start date <input type=\"date\"></label><br>\n    <button>Submit</button>\n  </fieldset>\n</form>",
+      "output": "Shows checkbox, radio group, range slider, and date picker.",
+      "tips": []
+    },
+    {
+      "id": "html-form-accessibility",
+      "courseId": "html",
+      "title": "Accessible Forms (labels, aria, errors)",
+      "concept": "Accessible forms can be used by screen readers and keyboards and clearly announce errors.",
+      "syntax": "<label for=\"id\">Text</label>\n<input id=\"id\" aria-describedby=\"hint error\">",
+      "explanation": "Accessibility rules for forms:\n1) Always label inputs (label + for/id)\n2) Group related controls with fieldset/legend\n3) Provide hints using aria-describedby\n4) When an error happens, show a clear message and connect it to the input\n5) Ensure keyboard focus is visible\n\nFor real sites, combine HTML validation with custom JS messages for best UX.",
+      "diagram": "",
+      "example": "<form>\n  <label for=\"email\">Email</label>\n  <input id=\"email\" type=\"email\" aria-describedby=\"hint\" required>\n  <div id=\"hint\">We will never share your email.</div>\n  <button>Submit</button>\n</form>",
+      "output": "Screen readers can read label and hint properly.",
+      "tips": []
+    },
+    {
+      "id": "html-aria",
+      "courseId": "html",
+      "title": "ARIA Basics (when to use)",
+      "concept": "ARIA attributes help accessibility when native HTML cannot express a role/state.",
+      "syntax": "aria-label\naria-expanded\nrole=\"button\"",
+      "explanation": "ARIA = Accessible Rich Internet Applications.\n\nRule: Prefer native HTML first.\n- Use <button> instead of <div role=\"button\"> whenever possible.\n\nUse ARIA when:\n- You build a custom component (dropdown, tabs)\n- You need to announce state (expanded/collapsed)\n- You need a label for an icon-only button (aria-label)\n\nCommon ARIA:\n- aria-label: accessible name\n- aria-expanded: true/false for toggles\n- aria-controls: links control to element ID",
+      "diagram": "",
+      "example": "<button aria-label=\"Open menu\">\u2630</button>",
+      "output": "Button has an accessible label even though it only shows an icon.",
+      "tips": [
+        "Do not add unnecessary ARIA. Bad ARIA can reduce accessibility."
+      ]
+    },
+    {
+      "id": "html-seo-structure",
+      "courseId": "html",
+      "title": "SEO with HTML Structure",
+      "concept": "SEO starts with semantic HTML, correct headings, and meaningful content.",
+      "syntax": "Use <title>, meta description, headings, <main>, <article>, <nav>",
+      "explanation": "SEO with HTML Structure (point\u2011to\u2011point)\n\n## In simple words\nSEO is helping search engines understand your page so it can show it to users.\n\n## What search engines look at\n1) <title> and meta description\n2) Heading structure (h1/h2/h3)\n3) Semantic tags (<main>, <article>, <nav>)\n4) Clean readable content (not only images)\n5) Links with meaningful text\n6) Image alt text\n\n## Best practice checklist\n- One clear H1 per page\n- Use H2 for sections and H3 for sub-sections\n- Write a good title (50\u201360 chars) + description (150\u2013160 chars)\n- Use canonical link if duplicates exist\n\n## Example\nA simple SEO-friendly structure.",
+      "diagram": "",
+      "example": "<head>\n  <title>HTML Tutorial - LearnWeb</title>\n  <meta name=\"description\" content=\"Learn HTML from scratch with examples.\">\n  <link rel=\"canonical\" href=\"https://example.com/html-tutorial\">\n</head>\n<body>\n  <main>\n    <h1>HTML Tutorial</h1>\n    <h2>Basics</h2>\n    <p>...</p>\n  </main>\n</body>",
+      "output": "Search engines can better understand the page topic and structure.",
+      "tips": []
+    },
+    {
+      "id": "css-cascade",
+      "courseId": "css",
+      "title": "The Cascade (How CSS decides)",
+      "concept": "The cascade is the rule system CSS uses to choose which style applies when multiple rules match.",
+      "syntax": "Order of decision:\n1) !important\n2) Specificity\n3) Source order (later wins)\n4) Inheritance",
+      "explanation": "When multiple rules apply to the same element, CSS chooses the winner:\n1) !important beats normal rules (avoid in real code)\n2) More specific selector wins (ID > class > element)\n3) If specificity is equal, the later rule wins\n4) Some properties inherit (like color, font-family); others don\u2019t (like margin)\n\nUnderstanding the cascade prevents \u201cwhy isn\u2019t my CSS working?\u201d problems.",
+      "diagram": "",
+      "example": "<p id=\"p\" class=\"c\">Hello</p>\n<style>\n  p{color:green}\n  .c{color:blue}\n  #p{color:red}\n</style>",
+      "output": "Text becomes red (ID rule wins).",
+      "tips": []
+    },
+    {
+      "id": "css-inheritance",
+      "courseId": "css",
+      "title": "Inheritance",
+      "concept": "Some CSS properties automatically pass from parent to child elements.",
+      "syntax": "Inheritable: color, font-family, line-height\nNot inheritable: margin, padding, border",
+      "explanation": "Inheritance makes styling easier: set font-family on body and all text uses it automatically.\nBut layout properties like margin/padding do not inherit.\n\nYou can control inheritance with:\n- inherit: force inherit\n- initial: reset to default\n- unset: behaves like inherit for inherited props, otherwise like initial",
+      "diagram": "",
+      "example": "<div class=\"box\">\n  <p>Child paragraph</p>\n</div>\n<style>\n.box{color:#1e6bd6;font-family:ui-sans-serif}\n</style>",
+      "output": "Paragraph inherits the blue color and font family.",
+      "tips": []
+    },
+    {
+      "id": "css-borders-shadows",
+      "courseId": "css",
+      "title": "Borders, Radius, Shadows",
+      "concept": "Borders and shadows create card-like UI used in modern tutorial sites.",
+      "syntax": "border: 1px solid ...;\nborder-radius: 12px;\nbox-shadow: 0 6px 18px rgba(...);",
+      "explanation": "Use borders for separation and box-shadow for depth. Keep shadows subtle (especially in light UI).\nBorder radius rounds corners and improves modern feel.",
+      "diagram": "",
+      "example": "<div class=\"card\">Card</div>\n<style>\n.card{padding:14px;border-radius:14px;border:1px solid rgba(15,23,42,.12);box-shadow:0 10px 30px rgba(15,23,42,.06)}\n</style>",
+      "output": "A soft elevated card appears.",
+      "tips": []
+    },
+    {
+      "id": "css-spacing-system",
+      "courseId": "css",
+      "title": "Spacing System (real UI)",
+      "concept": "A spacing system uses consistent gaps like 4/8/12/16/24 to make UI look clean.",
+      "syntax": "gap: 8px; padding: 12px; margin: 16px;",
+      "explanation": "Real websites avoid random spacing. Use consistent scale:\n4px: tiny gaps\n8px: small\n12px: normal\n16px: section spacing\n24px+: large sections\n\nThis makes UI feel professional and readable.",
+      "diagram": "",
+      "example": "<div class=\"stack\">\n  <div class=\"item\">One</div>\n  <div class=\"item\">Two</div>\n  <div class=\"item\">Three</div>\n</div>\n<style>\n.stack{display:flex;flex-direction:column;gap:12px}\n.item{padding:12px;border:1px solid rgba(0,0,0,.12);border-radius:12px}\n</style>",
+      "output": "Items appear in a neat vertical stack with consistent spacing.",
+      "tips": []
+    },
+    {
+      "id": "css-flexbox-patterns",
+      "courseId": "css",
+      "title": "Flexbox Patterns (navbars, cards, centering)",
+      "concept": "Flexbox powers real UI patterns: navbar layouts, equal cards, center alignment, and responsive rows.",
+      "syntax": "display:flex;\nalign-items:center;\njustify-content:space-between;\nflex-wrap:wrap;",
+      "explanation": "Real patterns:\n1) Navbar: space-between to separate logo and links\n2) Centering: align-items + justify-content\n3) Cards row: flex with gap + wrap for smaller screens\n4) Sticky footer layout often uses flex column\n\nFlexbox is one-dimensional: great for rows OR columns.",
+      "diagram": "",
+      "example": "<header class=\"nav\">\n  <div class=\"logo\">Logo</div>\n  <nav class=\"links\"><a href=\"#\">Home</a><a href=\"#\">Docs</a></nav>\n</header>\n<style>\n.nav{display:flex;justify-content:space-between;align-items:center;padding:10px;border:1px solid rgba(0,0,0,.12);border-radius:12px}\n.links{display:flex;gap:10px}\n.links a{padding:6px 10px;border-radius:999px}\n.links a:hover{background:rgba(30,107,214,.10)}\n</style>",
+      "output": "Navbar shows logo on left, links on right, with hover highlight.",
+      "tips": []
+    },
+    {
+      "id": "css-grid-patterns",
+      "courseId": "css",
+      "title": "Grid Patterns (page layout, responsive cards)",
+      "concept": "Grid is best for 2D layouts like page structure and responsive card galleries.",
+      "syntax": "display:grid;\ngrid-template-columns: repeat(auto-fit, minmax(220px, 1fr));\ngap: 12px;",
+      "explanation": "Practical grid pattern:\nrepeat(auto-fit, minmax(220px, 1fr))\n- Automatically creates as many columns as fit\n- Each column is at least 220px\n- Great for responsive card layouts without many media queries",
+      "diagram": "",
+      "example": "<div class=\"grid\">\n  <div class=\"c\">Card</div><div class=\"c\">Card</div><div class=\"c\">Card</div><div class=\"c\">Card</div>\n</div>\n<style>\n.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:12px}\n.c{padding:12px;border:1px solid rgba(0,0,0,.12);border-radius:12px}\n</style>",
+      "output": "Cards automatically reflow into fewer columns on smaller screens.",
+      "tips": []
+    },
+    {
+      "id": "css-responsive-patterns",
+      "courseId": "css",
+      "title": "Responsive Patterns (mobile-first)",
+      "concept": "Mobile-first means you design for small screens first, then enhance for larger screens.",
+      "syntax": "/* default: mobile */\n@media (min-width: 768px) { ... }\n@media (min-width: 1024px) { ... }",
+      "explanation": "Mobile-first is recommended because:\n- Most users browse on mobile\n- Your base CSS stays simpler\n- You add enhancements only when space increases\n\nCommon breakpoints:\n- 480px: small phones\n- 768px: tablets\n- 1024px: desktops",
+      "diagram": "",
+      "example": "<div class=\"layout\">\n  <div class=\"a\">A</div>\n  <div class=\"b\">B</div>\n</div>\n<style>\n.layout{display:grid;grid-template-columns:1fr;gap:10px}\n.layout > div{padding:12px;border:1px solid rgba(0,0,0,.12);border-radius:12px}\n@media (min-width:800px){\n  .layout{grid-template-columns:1fr 1fr}\n}\n</style>",
+      "output": "Stacks on mobile; becomes two columns on wide screens.",
+      "tips": []
+    },
+    {
+      "id": "css-reduced-motion",
+      "courseId": "css",
+      "title": "prefers-reduced-motion",
+      "concept": "Some users prefer reduced animation. Use prefers-reduced-motion to disable heavy animations.",
+      "syntax": "@media (prefers-reduced-motion: reduce) {\n  * { animation: none; transition: none; }\n}",
+      "explanation": "For accessibility, reduce motion for people who get motion sickness.\nYou can:\n- Disable animations/transitions\n- Shorten durations\n- Avoid parallax effects",
+      "diagram": "",
+      "example": "<div class=\"pulse\">Pulse</div>\n<style>\n.pulse{padding:10px;border:1px solid rgba(0,0,0,.12);border-radius:12px;display:inline-block;animation:p .8s ease-in-out infinite}\n@keyframes p{0%,100%{transform:scale(1)}50%{transform:scale(1.05)}}\n@media (prefers-reduced-motion: reduce){\n  .pulse{animation:none}\n}\n</style>",
+      "output": "The element pulses unless the user has reduced-motion enabled.",
+      "tips": []
+    },
+    {
+      "id": "js-dom-manipulation-patterns",
+      "courseId": "js",
+      "title": "DOM Manipulation Patterns (Real UI)",
+      "concept": "Real websites update UI by rendering state into the DOM, not by writing random DOM changes everywhere.",
+      "syntax": "Pattern:\n1) store state\n2) render(state)\n3) update state\n4) re-render",
+      "explanation": "A reliable approach:\n- Keep your data (state) in variables/arrays/objects\n- Write a render() function that builds DOM based on state\n- On events (click/input), update state and call render()\n\nThis avoids messy code where UI updates are scattered, and makes features easier to maintain.",
+      "diagram": "",
+      "example": "<div>\n  <input id=\"t\" placeholder=\"Add todo\">\n  <button id=\"add\">Add</button>\n  <ul id=\"list\"></ul>\n</div>\n<script>\nconst todos=[];\nconst t=document.getElementById('t');\nconst add=document.getElementById('add');\nconst list=document.getElementById('list');\n\nfunction render(){\n  // clear list safely\n  while(list.firstChild) list.removeChild(list.firstChild);\n  for(const item of todos){\n    const li=document.createElement('li');\n    li.textContent=item;\n    list.appendChild(li);\n  }\n}\n\nadd.addEventListener('click',()=>{\n  const v=t.value.trim();\n  if(!v) return;\n  todos.push(v);\n  t.value='';\n  render();\n});\nrender();\n</script>",
+      "output": "Typing and clicking Add appends items to the list.",
+      "tips": [
+        "Clear nodes with while(firstChild) removeChild for safe DOM updates.",
+        "Keep render() pure: it should only reflect state."
+      ]
+    },
+    {
+      "id": "js-security-dom",
+      "courseId": "js",
+      "title": "DOM Security (XSS prevention)",
+      "concept": "When you insert untrusted text into HTML, attackers can inject scripts. Use safe DOM APIs.",
+      "syntax": "Use textContent\nCreate elements\nAvoid innerHTML for user input",
+      "explanation": "XSS (Cross-Site Scripting) happens when attackers inject HTML/JS into your page.\n\nSafe rules:\n- Display user input with textContent\n- Build markup with createElement/appendChild\n- If you must render HTML, sanitize it using trusted libraries\n\nFor tutorial sites and editors, always treat user input as untrusted.",
+      "diagram": "",
+      "example": "<input id=\"t\" placeholder=\"Type anything\">\n<p id=\"out\"></p>\n<script>\nconst t=document.getElementById('t');\nconst out=document.getElementById('out');\nt.addEventListener('input',()=>{\n  out.textContent = t.value; // safe\n});\n</script>",
+      "output": "Typed text displays safely as plain text.",
+      "tips": [
+        "Never run user input in eval().",
+        "Never assign user input to event handler strings."
+      ]
+    },
+    {
+      "id": "js-flex-grid-real",
+      "courseId": "js",
+      "title": "Real Project: Responsive Layout with JS + CSS",
+      "concept": "A practical mini-project combines JS behavior with a responsive layout (flex/grid).",
+      "syntax": "Use CSS grid/flex for layout\nUse JS for toggles and dynamic content",
+      "explanation": "In real websites:\n- CSS handles layout and responsiveness\n- JS handles interaction (toggle menus, load content, update UI)\n\nThis example shows a responsive sidebar toggle pattern used in tutorial sites.",
+      "diagram": "",
+      "example": "<button id=\"toggle\">Toggle Menu</button>\n<div id=\"menu\">Menu content</div>\n<style>\n#menu{padding:10px;border:1px solid rgba(0,0,0,.12);border-radius:12px;margin-top:10px}\n.hidden{display:none}\n</style>\n<script>\nconst btn=document.getElementById('toggle');\nconst menu=document.getElementById('menu');\nbtn.addEventListener('click',()=>{\n  menu.classList.toggle('hidden');\n});\n</script>",
+      "output": "Clicking the button shows/hides the menu.",
+      "tips": []
+    },
+    {
+      "id": "js-datatypes-overview",
+      "courseId": "js",
+      "title": "JavaScript Data Types (Overview)",
+      "concept": "A data type is the kind of value you store in a variable (text, number, true/false, etc.).",
+      "syntax": "let value;\n// value can be any type in JavaScript",
+      "explanation": "**In simple words:** A data type tells you what a value *is* (text, number, etc.). JavaScript is dynamic, so a variable can hold different types at different times.\n\n**Why it matters:** If you know the type, you know what you can do with it (add numbers, join text, loop arrays, etc.). It also helps you avoid bugs.\n\n**How it works (step\u2011by\u2011step):**\n\n1. JavaScript values are split into **Primitive** types and **Objects**.\n2. Primitives are single values (like a number or a string).\n3. Objects store collections or complex things (like arrays, dates, functions, DOM elements).\n4. You can check a value\u2019s type using **typeof** (with one special case: typeof null).\n\n**Example idea:** Store different values in variables and print typeof to understand what each value is.\n\n**Common mistakes:**\n- Thinking numbers in quotes are numbers (\"10\" is a string).\n- Using == instead of === (can cause unexpected type conversions).\n\n**Tips:**\n- Prefer === for comparisons.\n- Use Number(), String(), Boolean() for explicit conversions when needed.",
+      "diagram": "",
+      "example": "// Try different values\nconst a = 42;\nconst b = \"42\";\nconst c = true;\nconst d = undefined;\nconst e = null;\n\nconst lines = [\n  `a = ${a}  | typeof: ${typeof a}`,\n  `b = ${b} | typeof: ${typeof b}`,\n  `c = ${c} | typeof: ${typeof c}`,\n  `d = ${d} | typeof: ${typeof d}`,\n  `e = ${e} | typeof: ${typeof e} (special case!)`\n];\n\nconst pre = document.createElement('pre');\npre.textContent = lines.join('\\n');\ndocument.body.appendChild(pre);",
+      "output": "Shows each value with its typeof result. Notice typeof null returns \"object\" (historic quirk).",
+      "tips": [
+        "JavaScript has 7 primitive types + Object type (arrays/functions are objects)."
+      ]
+    },
+    {
+      "id": "js-datatype-string",
+      "courseId": "js",
+      "title": "String (Text)",
+      "concept": "A string is text: letters, words, sentences, or any characters inside quotes.",
+      "syntax": "const name = \"Asha\";\nconst msg = `Hello, ${name}`;",
+      "explanation": "**In simple words:** Strings are text values. You write them inside quotes: '...' or \"...\" or backticks `...`.\n\n**Why it matters:** You use strings for names, messages, labels, user input, and anything text-related.\n\n**How it works (step\u2011by\u2011step):**\n\n1. Create a string with quotes.\n2. Join strings using + or template literals (`Hello ${name}` ).\n3. Use common string methods like .toUpperCase(), .includes(), .slice().\n\n**Example idea:** Build a welcome message using a name variable.\n\n**Common mistakes:**\n- Forgetting quotes around text (Asha is not a variable unless declared).\n- Using + with numbers and strings accidentally (\"1\" + 2 becomes \"12\").\n\n**Tips:**\n- Use template literals for readable strings.\n- Strings are immutable (methods return new strings).",
+      "diagram": "",
+      "example": "const name = \"Asha\";\nconst city = \"Hyderabad\";\n\nconst message = `Hello ${name}! Welcome to ${city}.`;\n\nconst pre = document.createElement('pre');\npre.textContent = message + \"\\n\" +\n  \"Length: \" + message.length + \"\\n\" +\n  \"Includes 'Welcome'? \" + message.includes(\"Welcome\");\ndocument.body.appendChild(pre);",
+      "output": "Prints the message, its length, and whether it includes a word.",
+      "tips": []
+    },
+    {
+      "id": "js-datatype-number",
+      "courseId": "js",
+      "title": "Number (Integer + Decimal)",
+      "concept": "Number represents integers and decimals (in JavaScript both are type 'number').",
+      "syntax": "const price = 99.5;\nconst count = 3;\nconst total = price * count;",
+      "explanation": "**In simple words:** Numbers are used for math: counting, prices, scores, percentages, etc.\n\n**Why it matters:** You need numbers to calculate totals, compare values, and control loops.\n\n**How it works (step\u2011by\u2011step):**\n\n1. Write numbers without quotes (10, 3.14).\n2. Use + - * / for calculations.\n3. Use Math.round(), Math.floor(), Math.ceil() when needed.\n4. Use Number.isNaN() to check invalid numbers.\n\n**Example idea:** Calculate total price and format it to 2 decimals.\n\n**Common mistakes:**\n- Treating \"10\" as number (it\u2019s a string).\n- Floating-point rounding surprises (0.1 + 0.2 is not exactly 0.3).\n\n**Tips:**\n- Use toFixed(2) for display (it returns a string).\n- For money, rounding rules matter.",
+      "diagram": "",
+      "example": "const price = 99.5;\nconst qty = 3;\nconst total = price * qty;\n\nconst pre = document.createElement('pre');\npre.textContent =\n  `price = ${price}\\n` +\n  `qty = ${qty}\\n` +\n  `total = ${total}\\n` +\n  `total (2 decimals) = ${total.toFixed(2)}`;\ndocument.body.appendChild(pre);",
+      "output": "Shows the total and the formatted total with 2 decimals.",
+      "tips": []
+    },
+    {
+      "id": "js-datatype-boolean",
+      "courseId": "js",
+      "title": "Boolean (true / false)",
+      "concept": "Boolean has only two values: true or false.",
+      "syntax": "const isLoggedIn = true;\nif (isLoggedIn) { ... }",
+      "explanation": "**In simple words:** A boolean is a yes/no value: true or false.\n\n**Why it matters:** Booleans control decisions in your program (if/else) and checks (isValid, isOpen, hasError).\n\n**How it works (step\u2011by\u2011step):**\n\n1. Create booleans with true/false.\n2. Comparisons produce booleans: 10 > 5 is true.\n3. Use booleans in if statements.\n\n**Example idea:** Check if a user is adult based on age.\n\n**Common mistakes:**\n- Using strings \"true\"/\"false\" instead of boolean true/false.\n- Confusing truthy/falsy values without understanding them.\n\n**Tips:**\n- Prefer clear boolean names: isAdult, hasToken, canEdit.",
+      "diagram": "",
+      "example": "const age = 19;\nconst isAdult = age >= 18;\n\nconst pre = document.createElement('pre');\npre.textContent = `age = ${age}\\nisAdult = ${isAdult}`;\ndocument.body.appendChild(pre);",
+      "output": "Shows age and whether the person is an adult.",
+      "tips": []
+    },
+    {
+      "id": "js-datatype-null-undefined",
+      "courseId": "js",
+      "title": "null vs undefined",
+      "concept": "undefined means \u201cnot assigned\u201d. null means \u201cintentionally empty / no value\u201d.",
+      "syntax": "let a;        // undefined\nlet b = null; // null",
+      "explanation": "**In simple words:** undefined: a variable exists but has no value yet.\nnull: you *set* the value to mean \u201cnothing here\u201d.\n\n**Why it matters:** Knowing the difference helps you write safe code and avoid errors like accessing properties of null.\n\n**How it works (step\u2011by\u2011step):**\n\n1. If you declare a variable but don\u2019t assign a value \u2192 undefined.\n2. Use null when you want to clear a value on purpose.\n3. Check using === undefined or === null.\n4. Remember: typeof null is 'object' (old bug).\n\n**Example idea:** Create variables with undefined and null, then check them safely.\n\n**Common mistakes:**\n- Using == and mixing null/undefined checks accidentally.\n- Calling methods on null/undefined (causes errors).\n\n**Tips:**\n- Use strict equality (===).\n- Optional chaining (obj?.prop) helps when values may be null/undefined.",
+      "diagram": "",
+      "example": "let a;          // undefined\nlet b = null;     // intentionally empty\n\nconst lines = [\n  `a: ${a} | typeof: ${typeof a}`,\n  `b: ${b} | typeof: ${typeof b} (special case)`\n];\n\nconst pre = document.createElement('pre');\npre.textContent = lines.join('\\n');\ndocument.body.appendChild(pre);",
+      "output": "Shows undefined and null and their typeof values.",
+      "tips": []
+    },
+    {
+      "id": "js-datatype-object",
+      "courseId": "js",
+      "title": "Object (Key \u2192 Value)",
+      "concept": "An object stores data as key-value pairs, like a real-world record (name, age, city).",
+      "syntax": "const user = { name: \"Asha\", age: 19 };\nuser.age; // 19\nuser[\"name\"];",
+      "explanation": "**In simple words:** Objects group related information together using keys (properties).\n\n**Why it matters:** Most real app data is stored as objects: user profiles, settings, product details, API responses.\n\n**How it works (step\u2011by\u2011step):**\n\n1. Create an object using { }.\n2. Read values using dot notation (user.name) or bracket notation (user['name']).\n3. Update values by assigning: user.age = 20.\n\n**Example idea:** Create a user object and print a sentence using its values.\n\n**Common mistakes:**\n- Forgetting quotes when using bracket keys (user[name] tries to read a variable).\n- Mutating objects accidentally when you wanted a copy.\n\n**Tips:**\n- Use dot notation for normal keys; bracket notation for dynamic keys.\n- Prefer const for objects (you can still change properties).",
+      "diagram": "",
+      "example": "const user = { name: \"Asha\", age: 19, city: \"Hyderabad\" };\n\nconst pre = document.createElement('pre');\npre.textContent = `${user.name} is ${user.age} years old and lives in ${user.city}.`;\ndocument.body.appendChild(pre);",
+      "output": "Prints a sentence built from the object properties.",
+      "tips": []
+    },
+    {
+      "id": "js-datatype-array",
+      "courseId": "js",
+      "title": "Array (List of values)",
+      "concept": "An array stores a list of values in order (like a list of courses or tasks).",
+      "syntax": "const items = [\"HTML\", \"CSS\", \"JS\"];\nitems.push(\"React\");\nitems[0];",
+      "explanation": "**In simple words:** Arrays hold ordered lists: items in a cart, students in a class, lessons in a course.\n\n**Why it matters:** Lists are everywhere in web apps. You display them, loop through them, and modify them.\n\n**How it works (step\u2011by\u2011step):**\n\n1. Create arrays using [ ].\n2. Access items by index (0-based).\n3. Add/remove items with push/pop/shift/unshift.\n4. Loop arrays with for, for...of, or .forEach().\n\n**Example idea:** Make an array of languages and print each one.\n\n**Common mistakes:**\n- Thinking arrays start at index 1 (they start at 0).\n- Using for...in for arrays (it iterates keys; prefer for...of).\n\n**Tips:**\n- Use .length to get number of items.\n- Use map/filter for clean transformations later.",
+      "diagram": "",
+      "example": "const langs = [\"HTML\", \"CSS\", \"JavaScript\"];\nconst pre = document.createElement('pre');\n\nlet out = \"Languages:\\n\";\nfor (const l of langs) out += \"- \" + l + \"\\n\";\n\npre.textContent = out;\ndocument.body.appendChild(pre);",
+      "output": "Prints a small list of languages.",
+      "tips": []
+    },
+    {
+      "id": "js-datatype-typeof",
+      "courseId": "js",
+      "title": "typeof Operator",
+      "concept": "typeof tells you the type of a value (as a string like 'number' or 'string').",
+      "syntax": "typeof 123        // 'number'\ntypeof \"hi\"      // 'string'\ntypeof undefined  // 'undefined'",
+      "explanation": "**In simple words:** typeof is an operator that returns a string describing the value type.\n\n**Why it matters:** It\u2019s helpful for debugging and for validating inputs (especially when reading user input or API data).\n\n**How it works (step\u2011by\u2011step):**\n\n1. Use typeof value to check primitive types.\n2. Remember special cases: typeof null is 'object'.\n3. Arrays are objects too; check with Array.isArray(arr).\n\n**Example idea:** Check typeof for values and also detect array properly.\n\n**Common mistakes:**\n- Using typeof to detect arrays (it returns 'object').\n- Using typeof null to detect null (it returns 'object').\n\n**Tips:**\n- Use Array.isArray(x) for arrays.\n- Use x === null to check null.",
+      "diagram": "",
+      "example": "const x = [1, 2, 3];\nconst y = null;\n\nconst lines = [\n  `typeof x: ${typeof x}`,\n  `Array.isArray(x): ${Array.isArray(x)}`,\n  `typeof y: ${typeof y}`,\n  `y === null: ${y === null}`\n];\n\nconst pre = document.createElement('pre');\npre.textContent = lines.join('\\n');\ndocument.body.appendChild(pre);",
+      "output": "Shows correct detection of array and null.",
+      "tips": []
+    },
+    {
+      "id": "js-datatype-conversion",
+      "courseId": "js",
+      "title": "Type Conversion (String \u2194 Number)",
+      "concept": "Type conversion changes a value from one type to another (e.g., '10' \u2192 10).",
+      "syntax": "Number(\"10\")   // 10\nString(10)     // '10'\nBoolean(0)     // false",
+      "explanation": "**In simple words:** Sometimes you need to convert types, especially when you read input from forms (inputs are strings).\n\n**Why it matters:** Without conversion, math and comparisons may behave incorrectly.\n\n**How it works (step\u2011by\u2011step):**\n\n1. Convert to number with Number(value) or parseInt/parseFloat.\n2. Convert to string with String(value).\n3. Convert to boolean with Boolean(value).\n4. Prefer explicit conversion instead of relying on automatic coercion.\n\n**Example idea:** Convert input string to number and add 1 correctly.\n\n**Common mistakes:**\n- \"10\" + 1 becomes \"101\" (string join), not 11.\n- parseInt without radix in old code (use Number or parseInt(value, 10)).\n\n**Tips:**\n- Form inputs return strings. Convert before doing math.\n- Use Number.isNaN(num) after conversion if needed.",
+      "diagram": "",
+      "example": "const inputValue = \"10\";   // like from an <input>\nconst n = Number(inputValue);\n\nconst pre = document.createElement('pre');\npre.textContent =\n  `inputValue (string): ${inputValue}\\n` +\n  `Number(inputValue): ${n}\\n` +\n  `n + 1 = ${n + 1}`;\ndocument.body.appendChild(pre);",
+      "output": "Shows conversion and correct numeric addition.",
+      "tips": []
+    },
+    {
+      "id": "js-loops-for",
+      "courseId": "js",
+      "title": "for Loop",
+      "concept": "for loop repeats code a fixed number of times (great when you know the count).",
+      "syntax": "for (let i = 0; i < 5; i++) {\n  // code\n}",
+      "explanation": "**In simple words:** A for loop is like: \u201cdo this 5 times\u201d. It has start, condition, and step.\n\n**Why it matters:** Loops help you repeat tasks: print items, calculate totals, build lists, etc.\n\n**How it works (step\u2011by\u2011step):**\n\n1. Start: create a counter (let i = 0).\n2. Condition: keep running while condition is true (i < 5).\n3. Step: update counter each time (i++).\n4. Inside the block runs each time.\n\n**Example idea:** Print numbers from 1 to 5.\n\n**Common mistakes:**\n- Off-by-one errors (<= vs <).\n- Forgetting i++ causing infinite loop.\n\n**Tips:**\n- Use meaningful variable names when needed (index).",
+      "diagram": "",
+      "example": "let out = \"\";\nfor (let i = 1; i <= 5; i++) {\n  out += \"Count: \" + i + \"\\n\";\n}\nconst pre = document.createElement('pre');\npre.textContent = out;\ndocument.body.appendChild(pre);",
+      "output": "Shows Count: 1 ... Count: 5",
+      "tips": []
+    },
+    {
+      "id": "js-loops-while",
+      "courseId": "js",
+      "title": "while Loop",
+      "concept": "while loop repeats as long as a condition is true (good when you don\u2019t know the count).",
+      "syntax": "while (condition) {\n  // code\n}",
+      "explanation": "**In simple words:** A while loop is like: \u201ckeep doing this until the condition becomes false\u201d.\n\n**Why it matters:** Use while when you don\u2019t know how many times you\u2019ll repeat (e.g., reading until empty, retry until success).\n\n**How it works (step\u2011by\u2011step):**\n\n1. Check the condition first.\n2. If true, run the body.\n3. Update something inside so the condition eventually becomes false.\n\n**Example idea:** Count down from 5 to 1.\n\n**Common mistakes:**\n- Forgetting to update the variable inside the loop.\n- Wrong condition causing infinite loop.\n\n**Tips:**\n- Always ensure the loop can end.",
+      "diagram": "",
+      "example": "let n = 5;\nlet out = \"\";\nwhile (n > 0) {\n  out += n + \"\\n\";\n  n--;\n}\nconst pre = document.createElement('pre');\npre.textContent = out;\ndocument.body.appendChild(pre);",
+      "output": "Shows 5, 4, 3, 2, 1 each on new line.",
+      "tips": []
+    },
+    {
+      "id": "js-loops-do-while",
+      "courseId": "js",
+      "title": "do...while Loop",
+      "concept": "do...while runs the code at least once, then repeats while condition is true.",
+      "syntax": "do {\n  // code\n} while (condition);",
+      "explanation": "**In simple words:** do...while is like: \u201cdo it once, then keep doing it if the condition is true\u201d.\n\n**Why it matters:** Useful when you must run at least once (e.g., show menu once, then repeat if user wants).\n\n**How it works (step\u2011by\u2011step):**\n\n1. Run the loop body once.\n2. Then check condition.\n3. Repeat if condition is true.\n\n**Example idea:** Print at least one message even when condition is false initially.",
+      "diagram": "",
+      "example": "let n = 0;\nlet out = \"\";\ndo {\n  out += \"This runs at least once\\n\";\n  n++;\n} while (n < 0); // false after first run\nconst pre = document.createElement('pre');\npre.textContent = out;\ndocument.body.appendChild(pre);",
+      "output": "Shows the line once because do...while executes first.",
+      "tips": []
+    },
+    {
+      "id": "js-loops-for-of",
+      "courseId": "js",
+      "title": "for...of Loop (Best for arrays)",
+      "concept": "for...of loops through values in an iterable (like arrays).",
+      "syntax": "for (const item of array) {\n  // item is each value\n}",
+      "explanation": "**In simple words:** for...of gives you each value in an array, one by one.\n\n**Why it matters:** It\u2019s clean and beginner-friendly for arrays and strings.\n\n**How it works (step\u2011by\u2011step):**\n\n1. Use for (const item of items).\n2. item is the current value.\n3. No index needed unless you want it.\n\n**Example idea:** Print all course names from an array.",
+      "diagram": "",
+      "example": "const courses = [\"HTML\", \"CSS\", \"JavaScript\"];\nlet out = \"\";\nfor (const c of courses) out += c + \"\\n\";\nconst pre = document.createElement('pre');\npre.textContent = out;\ndocument.body.appendChild(pre);",
+      "output": "Prints each course on new line.",
+      "tips": []
+    },
+    {
+      "id": "js-loops-for-in",
+      "courseId": "js",
+      "title": "for...in Loop (Objects)",
+      "concept": "for...in loops through keys (property names) of an object.",
+      "syntax": "for (const key in obj) {\n  console.log(key, obj[key]);\n}",
+      "explanation": "**In simple words:** for...in is mainly for objects. It gives you the keys.\n\n**Why it matters:** Objects store key\u2192value data; looping keys lets you read all values.\n\n**How it works (step\u2011by\u2011step):**\n\n1. Use for (const key in obj).\n2. Access value using obj[key].\n3. Prefer Object.keys/entries in modern code for arrays.\n\n**Example idea:** Loop through a user object and print key/value pairs.\n\n**Common mistakes:**\n- Using for...in on arrays (order/keys issues).\n\n**Tips:**\n- For arrays, prefer for...of or array methods.",
+      "diagram": "",
+      "example": "const user = { name: \"Asha\", age: 19, city: \"Hyderabad\" };\nlet out = \"\";\nfor (const key in user) {\n  out += key + \": \" + user[key] + \"\\n\";\n}\nconst pre = document.createElement('pre');\npre.textContent = out;\ndocument.body.appendChild(pre);",
+      "output": "Shows each property name and its value.",
+      "tips": []
+    },
+    {
+      "id": "js-loops-break-continue",
+      "courseId": "js",
+      "title": "break and continue",
+      "concept": "break stops the loop completely. continue skips the current iteration and moves on.",
+      "syntax": "break;\ncontinue;",
+      "explanation": "**In simple words:** break = \u201cstop now\u201d. continue = \u201cskip this one\u201d.\n\n**Why it matters:** They help when you want to exit early or skip unwanted items.\n\n**How it works (step\u2011by\u2011step):**\n\n1. Use break when you found what you need (search).\n2. Use continue to skip invalid values.\n3. Keep code readable\u2014don\u2019t overuse.\n\n**Example idea:** Find first number greater than 10 and skip negatives.",
+      "diagram": "",
+      "example": "const nums = [-2, 3, 5, 12, 20];\nlet found = null;\n\nfor (const n of nums) {\n  if (n < 0) continue;         // skip negatives\n  if (n > 10) { found = n; break; } // stop at first > 10\n}\n\nconst pre = document.createElement('pre');\npre.textContent = \"Found: \" + found;\ndocument.body.appendChild(pre);",
+      "output": "Skips -2 and stops when it finds 12. Output: Found: 12",
+      "tips": []
+    }
+  ]
+}
